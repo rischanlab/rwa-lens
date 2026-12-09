@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "window": [
+    "2026-06-01T00:00:00+00:00",
+    "2026-07-01T00:00:00+00:00"
+  ],
+  "descriptions": {
+    "SYNTH-FUND": "Constructed to show every mechanism at once: subscriptions, instant and manual redemptions through documented issuer contracts, a lending pool holding a quarter of supply, a few investor-to-investor transfers and one unresolved transfer."
+  }
+}

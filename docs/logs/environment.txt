@@ -1,0 +1,14 @@
+Recorded 2026-11-10T04:53Z
+Linux x86_64
+Python 3.13.18
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.4
+pillow==13.0.0
+playwright==1.63.0
+polars==2.1.0
+polars-runtime-32==2.1.0
+pytest==9.2.0
+ruff==0.17.4
+rwa-liquidity==0.1.1 (commit 38496d49c6928a5d39bb7243761982ebddc53f8f; repository link withheld for double-blind review)
+Chromium: Playwright-bundled build, used only by scripts/figures.py

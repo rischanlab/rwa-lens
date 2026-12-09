@@ -1,0 +1,14 @@
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/overview.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/lanes_demo.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/lanes_demo_residual.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/lanes_ousg.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/lanes_usyc.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/lanes_ousg_jul.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/ladder_ousg.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/ladder_demo.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/ladder_usyc.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/coverage_ousg.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/coverage_demo.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/months_usyc.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/months_ousg.png
+wrote /tmp/claude-0/-home-claude/d32dc6e5-3026-5dc2-8763-adbfcb1d165b/scratchpad/rwa-lens/docs/figures/page_demo.png

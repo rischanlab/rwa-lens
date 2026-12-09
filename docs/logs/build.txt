@@ -1,0 +1,1 @@
+wrote site/data/bundle.json: 20 assets (16 from paper panel, 3 from rwa-liquidity sample, 1 from synthetic demo); event data attached to OUSG 2026-08, USYC 2026-08

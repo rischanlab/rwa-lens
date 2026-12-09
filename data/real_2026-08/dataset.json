@@ -1,0 +1,16 @@
+{
+  "synthetic": false,
+  "window": [
+    "2026-08-01T00:00:00+00:00",
+    "2026-09-01T00:00:00+00:00"
+  ],
+  "blocks": [
+    25656293,
+    25878704
+  ],
+  "head_block": 26086416,
+  "descriptions": {
+    "OUSG": "Every OUSG Transfer event in blocks 25,656,293 to 25,878,704 (August 2026), with balances of every address reconstructed from the full Transfer history up to block 25,878,704.",
+    "USYC": "Every USYC Transfer event in blocks 25,656,293 to 25,878,704 (August 2026), with balances of every address reconstructed from the full Transfer history up to block 25,878,704."
+  }
+}

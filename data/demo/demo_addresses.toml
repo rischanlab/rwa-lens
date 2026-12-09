@@ -1,0 +1,26 @@
+# Scenario-defined addresses for the SYNTHETIC dataset in this directory, in
+# rwa-liquidity's known_addresses.toml schema. None of these addresses exists.
+
+schema_version = 1
+
+# Every role below is assigned by the synthetic scenario. rwa-lens reads this
+# key and labels each role "scenario_defined", never as documentation.
+provenance = "scenario"
+
+[[asset]]
+uid = "ethereum:0x00000000000000000000000000000000000000f1"  # SYNTH-FUND
+excluded_contracts = [
+    # Listed as a pool by the synthetic scenario.
+    "0x00000000000000000000000000000000000fc001", # Synthetic lending pool
+]
+issuer_addresses = [
+    # Listed as issuer contracts by the synthetic scenario.
+    "0x00000000000000000000000000000000000fb001", # Instant manager
+    "0x00000000000000000000000000000000000fb002", # Manual-redemption recipient
+]
+notes = """
+Synthetic. The instant manager receives tokens from a redeeming investor and
+burns them in the same transaction; the recipient receives tokens for manual
+redemptions and burns them later. The lending pool holds tokens on behalf of
+its depositors and is excluded from the retained holder population.
+"""

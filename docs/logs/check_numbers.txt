@@ -1,0 +1,129 @@
+PASS  Panel identities (V_all = sum of categories, T, F, X, HHI_ret = C^2 HHI_cond) on 135 measured rows: 0 rows fail
+PASS  Panel size: assets: 16
+PASS  Panel size: months: 9
+PASS  Panel size: rows: 144
+PASS  Aug 2026: assets with at least one Transfer event: 11
+PASS  Aug 2026: assets with no Transfer event: 4
+PASS  Aug 2026: assets not measured (PAXG): 1
+PASS  Aug 2026: active assets with excluded share X in 33.8-95.5%: 8
+PASS    lowest X in that group (FDIT): 33.777%
+PASS    highest X in that group (USYC): 95.481%
+PASS  CGT Aug: Transfer events: 1
+PASS  CGT Aug: recorded turnover: 1.7465e-11
+PASS  CANA Aug: F: 1
+PASS  CANA Aug: Transfer events: 800
+PASS  Busiest measured asset in Aug (USTB): Transfer events: 2452
+PASS  USYC Aug: T_all: 1090.4%
+PASS  USYC Aug: T_res: 49.27%
+PASS  USYC Aug: F: 22.129
+PASS  USYC Aug: X: 95.48%
+PASS  USYC Aug: creation share of supply: 467.89 pp
+PASS  USYC Aug: destruction share of supply: 573.23 pp
+PASS  USYC Aug: issuer-linked volume: 0
+PASS  USYC Aug: T_all - T_res: 1041.1 pp
+PASS  OUSG Aug: T_all: 52.86%
+PASS  OUSG Aug: T_res: 5.63%
+PASS  OUSG Aug: F: 9.391
+PASS  OUSG Aug: X: 89.35%
+PASS  OUSG Aug: creation: 3.37 pp
+PASS  OUSG Aug: destruction: 21.93 pp
+PASS  OUSG Aug: issuer-linked: 21.93 pp
+PASS  OUSG Aug: issuer-linked / destruction volume: 1.000000
+PASS  OUSG Aug: Transfer events: 29
+PASS  OUSG Aug: coverage C: 72.09%
+PASS  OUSG Aug: all-address HHI: 1680.3
+PASS  OUSG Aug: retained-address HHI: 901.3
+PASS  OUSG Aug: conditional retained-address HHI: 1734.3
+PASS  OUSG Aug: C^2: 0.520
+PASS  OUSG Dec 2025: coverage C: 94.61%
+PASS  OUSG Dec 2025: retained-address HHI: 654.1
+PASS  OUSG Dec 2025: conditional HHI: 730.7
+PASS  OUSG Dec->Aug: retained HHI change: +37.8%
+PASS  OUSG Dec->Aug: conditional HHI change: +137.3%
+PASS  OUSG: ratio of the two relative increases: 3.633
+PASS  OUSG Aug: T_res with no issuer roles (look-ahead bound): 27.558%
+PASS  OUSG Aug: issuer-linked volume (native units): 264,264.44260
+PASS  TBILL Aug: issuer-linked share of recorded volume: 22.277%
+PASS  USYC Dec 2025: coverage C (below the 50% floor): 38.40%
+PASS  USYC Dec 2025: derived conditional HHI = HHI_ret / C^2 (not a pipeline value): 5182.1
+PASS  USYC Dec 2025: pipeline conditional HHI withheld (null): 0 non-null
+PASS  Manifest: issuer roles: 18
+PASS  Manifest: issuer roles on a current official page: 10
+PASS  Manifest: issuer roles listed as deprecated on the official page: 3
+PASS  Manifest: issuer roles from archived official pages: 2
+PASS  Manifest: issuer roles from explorer labels: 2
+PASS  Manifest: issuer roles with no source: 1
+PASS  Manifest: pool roles, all explorer labels: 9
+PASS  Manifest: OUSG deprecated roles retired before Dec 2025: 3
+PASS  OUSG replay: Transfer events in Aug 2026: 29
+PASS  OUSG replay: category counts equal the panel (max abs difference): 0
+PASS  OUSG replay: category volumes equal the panel (max relative difference): 2.20e-16
+PASS  OUSG replay: closing balances sum to panel supply (relative): 0.00e+00
+PASS  OUSG replay: addresses with nonzero balance: 50
+PASS  OUSG replay: C, HHI (all, ret, cond), top-10 shares equal the panel (max relative difference): 2.62e-16
+PASS  OUSG replay: destructions sent to a non-zero boundary address: 0
+PASS  USYC replay: Transfer events in Aug 2026: 112
+PASS  USYC replay: category counts equal the panel (max abs difference): 0
+PASS  USYC replay: category volumes equal the panel (max relative difference): 1.95e-16
+PASS  USYC replay: closing balances sum to panel supply (relative): 0.00e+00
+PASS  USYC replay: addresses with nonzero balance: 25
+PASS  USYC replay: C, HHI (all, ret, cond), top-10 shares equal the panel (max relative difference): 2.83e-16
+PASS  USYC replay: destructions sent to a non-zero boundary address: 0
+PASS  OUSG: instant redemptions (deposit + burn, same tx, consecutive logs): 5
+PASS  OUSG: instant-redemption volume, one leg: 183,768.33
+PASS  OUSG: manual deposits / burns: 54
+PASS  OUSG: manual-redemption volume, one leg (deposits = burns): 80,496.11
+PASS  OUSG: manual deposits minus burns: 0.00e+00
+PASS  OUSG: shortest deposit-to-burn lag (minutes): 9.8
+PASS  OUSG: longest deposit-to-burn lag (hours): 11.02
+PASS  OUSG: last burn equals the two deposits of 31 Aug: 0.00e+00
+PASS  OUSG: last burn amount: 51,277.00
+PASS  OUSG: every destruction pairs with issuer-linked deposits (volume): 0.00e+00
+PASS  OUSG: recorded turnover with each redemption pair counted once: 30.93%
+PASS  OUSG: points of T_all added by counting each redemption twice: 21.93
+PASS  OUSG: issuer addresses with any issuer-linked event: 2
+PASS  OUSG: issuer-linked events at deprecated addresses: 0
+PASS  OUSG: active issuer addresses are on the current page: 2
+PASS  OUSG: evidence bar, issuer's current page: 41.49%
+PASS  OUSG: evidence bar, zero-address convention: 47.86%
+PASS  OUSG: evidence bar, residual default: 10.65%
+PASS  OUSG: residual events feeding one instant redemption: 2
+PASS  OUSG: their sum equals the redemption: 0.00e+00
+PASS  OUSG: share of residual volume ending in that redemption: 99.962%
+PASS  OUSG: minutes from first feeding transfer to redemption: 2.2
+PASS  OUSG: other residual: 26.04
+PASS  OUSG: creations to one address: 4
+PASS  OUSG: that address's closing balance equals its minted sum: 0.00e+00
+PASS  OUSG: creation volume: 40,611.56
+PASS  USYC: transactions minting to the round-trip address: 10
+PASS  USYC: minted amount returned to zero within the same transactions: 0.00e+00
+PASS  USYC: round-trip volume (million units): 180.00
+PASS  USYC: round trips, share of creation volume: 99.13%
+PASS  USYC: round trips, share of destruction volume: 80.91%
+PASS  USYC: round trips, points of T_all: 927.61
+PASS  USYC: pool is listed in the registry: 1
+PASS  USYC: residual transfers from the pool, all to one address: 231
+PASS  USYC: that address appears in no registry list: 0
+PASS  USYC: pool-to-address volume (million units): 17.008
+PASS  USYC: share of residual volume: 88.94%
+PASS  USYC: each pool transfer burned by the recipient, shortest lag (min): 0.8
+PASS  USYC: longest lag (min): 6.4
+PASS  USYC: pool transfer and burn in the same transaction: 0
+PASS  USYC: T_res without pool-touching residual: 5.45%
+PASS  USYC: Aug events touching a listed teller: 0
+PASS  OUSG baseline: addresses (incl. zero): 17
+PASS  OUSG baseline: zero-address degree: 6
+PASS  OUSG baseline: highest degree of another address: 6
+PASS  OUSG baseline (networkx): zero-address betweenness: 0.512
+PASS  OUSG baseline (networkx): next betweenness: 0.458
+PASS  OUSG baseline: events touching zero: 55.2%
+PASS  OUSG baseline: volume touching zero: 47.9%
+PASS  OUSG baseline: crossings, force layout: 4
+PASS  OUSG baseline: crossings, zero split: 0
+PASS  OUSG fixture: distinct address pairs: 17
+PASS  OUSG fixture: zero-address degree (stdlib): 6
+PASS  OUSG fixture (stdlib Brandes): zero-address betweenness: 0.5125
+PASS  OUSG fixture (stdlib Brandes): second and third betweenness: 46.129
+PASS  OUSG fixture: crossings from exported force layout: 4
+PASS  OUSG fixture: crossings from exported split layout: 0
+128/128 pass

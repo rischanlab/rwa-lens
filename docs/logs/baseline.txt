@@ -1,0 +1,168 @@
+{
+  "settings": {
+    "networkx": "3.7",
+    "layout": "spring_layout(seed=7, k=0.6, iterations=50)",
+    "betweenness": "betweenness_centrality, normalised, unweighted",
+    "graph_for_statistics": "undirected simple graph",
+    "crossing_definition": "pairs of straight segments between layout positions of distinct simple-graph edges with four distinct endpoints whose orientations strictly separate (ccw test)",
+    "fixture": "docs/baseline/edges.csv; docs/baseline/positions_*.json"
+  },
+  "data": "data/demo/transfer_events.csv, asset ethereum:0x00000000000000000000000000000000000000f1",
+  "force": {
+    "addresses": 26,
+    "transfer_events": 39,
+    "distinct_pairs": 31,
+    "top_degree": [
+      [
+        "0x0000000000000000000000000000000000000000",
+        10
+      ],
+      [
+        "0x00000000000000000000000000000000000fc001",
+        8
+      ],
+      [
+        "0x00000000000000000000000000000000000fb001",
+        6
+      ]
+    ],
+    "top_betweenness": [
+      [
+        "0x0000000000000000000000000000000000000000",
+        0.43
+      ],
+      [
+        "0x00000000000000000000000000000000000f1001",
+        0.4017
+      ],
+      [
+        "0x00000000000000000000000000000000000fc001",
+        0.3983
+      ]
+    ],
+    "straight_edge_crossings": 21,
+    "zero_degree": 10,
+    "max_other_degree": 8,
+    "zero_betweenness_rank": 1,
+    "zero_event_share": 0.4358974358974359,
+    "zero_volume_share": 0.5765229864228858
+  },
+  "force_zero_split": {
+    "addresses": 27,
+    "transfer_events": 39,
+    "distinct_pairs": 31,
+    "top_degree": [
+      [
+        "mint source",
+        8
+      ],
+      [
+        "0x00000000000000000000000000000000000fc001",
+        8
+      ],
+      [
+        "0x00000000000000000000000000000000000fb001",
+        6
+      ]
+    ],
+    "top_betweenness": [
+      [
+        "0x00000000000000000000000000000000000f1001",
+        0.4533
+      ],
+      [
+        "0x00000000000000000000000000000000000fc001",
+        0.4272
+      ],
+      [
+        "mint source",
+        0.3544
+      ]
+    ],
+    "straight_edge_crossings": 13
+  }
+}
+{
+  "settings": {
+    "networkx": "3.7",
+    "layout": "spring_layout(seed=7, k=0.6, iterations=50)",
+    "betweenness": "betweenness_centrality, normalised, unweighted",
+    "graph_for_statistics": "undirected simple graph",
+    "crossing_definition": "pairs of straight segments between layout positions of distinct simple-graph edges with four distinct endpoints whose orientations strictly separate (ccw test)",
+    "fixture": "docs/baseline_ousg/edges.csv; docs/baseline_ousg/positions_*.json"
+  },
+  "data": "data/real_2026-08/transfer_events.csv, asset ethereum:0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+  "force": {
+    "addresses": 17,
+    "transfer_events": 29,
+    "distinct_pairs": 17,
+    "top_degree": [
+      [
+        "0x0000000000000000000000000000000000000000",
+        6
+      ],
+      [
+        "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d",
+        6
+      ],
+      [
+        "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+        5
+      ]
+    ],
+    "top_betweenness": [
+      [
+        "0x0000000000000000000000000000000000000000",
+        0.5125
+      ],
+      [
+        "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d",
+        0.4583
+      ],
+      [
+        "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+        0.2958
+      ]
+    ],
+    "straight_edge_crossings": 4,
+    "zero_degree": 6,
+    "max_other_degree": 6,
+    "zero_betweenness_rank": 1,
+    "zero_event_share": 0.5517241379310345,
+    "zero_volume_share": 0.4786361471963101
+  },
+  "force_zero_split": {
+    "addresses": 18,
+    "transfer_events": 29,
+    "distinct_pairs": 17,
+    "top_degree": [
+      [
+        "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d",
+        6
+      ],
+      [
+        "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+        5
+      ],
+      [
+        "mint source",
+        4
+      ]
+    ],
+    "top_betweenness": [
+      [
+        "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+        0.5404
+      ],
+      [
+        "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d",
+        0.4412
+      ],
+      [
+        "burn sink",
+        0.3971
+      ]
+    ],
+    "straight_edge_crossings": 0
+  }
+}

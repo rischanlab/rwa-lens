@@ -1,0 +1,77 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=developers.circle.com%2Ftokenized%2Fusyc%2Fsmart-contracts&output=json&from=2024&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Clength",
+ "status": 200,
+ "fetched_at": "2026-11-30T00:31:31Z",
+ "rows": [
+  {
+   "timestamp": "20250623223939",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "200",
+   "digest": "LMVODDU6HXTYRGQTXJAJA2Z26DYCSSFB",
+   "length": "35482"
+  },
+  {
+   "timestamp": "20250917060526",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "200",
+   "digest": "R7NKFQOUTTWWLFNGEH6LCEFJZ6RAXQ26",
+   "length": "38035"
+  },
+  {
+   "timestamp": "20260113065714",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "200",
+   "digest": "R7D7WA43ESIYD2RCZNVO7OJCCRHC5QA4",
+   "length": "86678"
+  },
+  {
+   "timestamp": "20260513165536",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "200",
+   "digest": "ZVSJJ3UGKLWO3QQHS5Z6PCZW6YS6QKVF",
+   "length": "107709"
+  },
+  {
+   "timestamp": "20260909095417",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "200",
+   "digest": "P44GO74EL2K5QGWXACUYVTFTLI3CDWIM",
+   "length": "52814"
+  },
+  {
+   "timestamp": "20260909095421",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "200",
+   "digest": "VYGA4HKRPSSOZEBWC3M4GLGL663L2JZH",
+   "length": "52780"
+  },
+  {
+   "timestamp": "20261006075945",
+   "original": "http://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "301",
+   "digest": "OQ3OBNFR7DBCFQ4ANGEQW5P2FOXZZJRA",
+   "length": "339"
+  },
+  {
+   "timestamp": "20261108080617",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "200",
+   "digest": "SLDJXVA2QMMC73ZSETQY2PGB2V6NSWIR",
+   "length": "39013"
+  },
+  {
+   "timestamp": "20261108080618",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "-",
+   "digest": "SLDJXVA2QMMC73ZSETQY2PGB2V6NSWIR",
+   "length": "1484"
+  },
+  {
+   "timestamp": "20261114055030",
+   "original": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "statuscode": "200",
+   "digest": "CTJCA7NJXL63WYYD2SLX5DTRQ4OCVDVC",
+   "length": "37709"
+  }
+ ]
+}

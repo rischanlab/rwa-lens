@@ -1,0 +1,2 @@
+asset_uid,source,symbol,name,total_supply,market_value_usd,price_usd,holder_count,retrieved_at,as_of,decimals
+ethereum:0x00000000000000000000000000000000000000f1,synthetic_chain,SYNTH-FUND,Synthetic tokenized money-market fund,103406061.14,103406061.14,1.0,27,2026-07-01T00:00:00+00:00,2026-07-01T00:00:00+00:00,6

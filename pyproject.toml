@@ -1,0 +1,63 @@
+[project]
+name = "rwa-lens"
+version = "0.1.0"
+description = "Lifecycle-aware visualization of tokenized real-world asset transfers, built on rwa-liquidity."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["rwa", "tokenization", "visualization", "visual-analytics", "blockchain", "liquidity"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+    # Pinned to the release whose classification rules, address list and panel
+    # this project visualizes. Every transfer category comes from
+    # rwa_liquidity.paper.categorize, so the page cannot drift from the paper.
+    "rwa-liquidity @ git+https://github.com/Atytmr07/rwa-liquidity@v0.1.1",
+]
+
+[project.scripts]
+rwa-lens = "rwa_lens.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.9", "playwright>=1.47"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rwa_lens"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B", "SIM", "RUF", "PTH"]
+
+[tool.ruff.lint.per-file-ignores]
+# A flat audit script: one long check() call per claim reads better than wrapped ones.
+"scripts/check_numbers.py" = ["E501", "PTH123", "SIM115"]
+# Standard-library data scripts written to be read top to bottom next to the paper.
+"scripts/build_checks.py" = ["E501", "PTH123", "SIM115"]
+"scripts/patterns.py" = ["E501", "PTH123", "SIM115", "E731"]
+"scripts/fig_*.py" = ["E501", "PTH123", "SIM115", "E402", "E731", "E702", "B905"]
+"scripts/web_evidence_analysis.py" = ["E501", "PTH123", "SIM115"]
+"tests/test_checks.py" = ["PTH123", "SIM115"]
+"data/web_evidence/*.py" = ["E501", "PTH", "SIM115", "B905", "E722"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra"]

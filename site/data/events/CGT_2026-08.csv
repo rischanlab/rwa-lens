@@ -1,0 +1,2 @@
+tx_hash,log_index,block_number,block_time,from_address,to_address,raw_amount,amount,category
+0x59f31bbe5b97dcc85fd8693c36d0ffc984b4ef5a39e95c4f1043fc79eff1474b,222,25699399,2026-08-07T00:07:35Z,0xc73de4f1cadcb91b8eb921ddaaea5cb9baf1dd57,0x84f1e166d7f0c4884cbff06a35600442c80ecd76,176,0.00000176,residual

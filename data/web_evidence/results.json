@@ -1,0 +1,1376 @@
+{
+ "collected_at_start": "2026-11-30T00:26:29Z",
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15",
+ "pages": {
+  "ondo": {
+   "url": "https://docs.ondo.finance/addresses",
+   "asset": "OUSG",
+   "addresses": [
+    "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+    "0x2826989983e3a66f0622132d019c2ae173eb6a43",
+    "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d",
+    "0xf16c188c2d411627d39655a60409ec6707d3d5e8",
+    "0x3501883a646f1f8417bcb62162372550954d618f"
+   ],
+   "live": {
+    "fetched_at": "2026-11-30T00:26:29Z",
+    "status": 200,
+    "final_url": "https://docs.ondo.finance/addresses",
+    "bytes": 349379,
+    "sha256": "ceb5f76fe90c640ec9167fdbcc3c909613fbd132a29da30a1b78460683b02437",
+    "present": {
+     "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+     "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+     "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+     "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+     "0x3501883a646f1f8417bcb62162372550954d618f": true
+    },
+    "file": "pages/ondo_live.html.gz"
+   },
+   "cdx": {
+    "status": 200,
+    "n_captures": 19
+   },
+   "n_distinct_versions": 19,
+   "versions": [
+    {
+     "timestamp": "20240224192743",
+     "digest": "OCQO52M7W4DVQOUVOIIQZKMPNUXDPMLO",
+     "archive_url": "https://web.archive.org/web/20240224192743id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 34240,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": false,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": false,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": false,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20240224192743.html.gz"
+    },
+    {
+     "timestamp": "20240303204231",
+     "digest": "T3PEBRVUCYTXO4CXARQZYCPUIQBPEIXO",
+     "archive_url": "https://web.archive.org/web/20240303204231id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 34240,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": false,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": false,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": false,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20240303204231.html.gz"
+    },
+    {
+     "timestamp": "20240615171921",
+     "digest": "E455SQV6PD62Y42AUSUTAI3YNA36EIO2",
+     "archive_url": "https://web.archive.org/web/20240615171921id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 116863,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": false,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": false,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20240615171921.html.gz"
+    },
+    {
+     "timestamp": "20240909083242",
+     "digest": "5WX5CY4XSJVT6VMRQXN325I3P7ZUKEQV",
+     "archive_url": "https://web.archive.org/web/20240909083242id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 128490,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": false,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": false,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20240909083242.html.gz"
+    },
+    {
+     "timestamp": "20241211063111",
+     "digest": "ZC67B2GRHOCTTTCF4NFSWIFNITQXIY5B",
+     "archive_url": "https://web.archive.org/web/20241211063111id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 127644,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": false,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": false,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20241211063111.html.gz"
+    },
+    {
+     "timestamp": "20250223123134",
+     "digest": "WFJXD5YUAUNVD6XECVJUKENQHBILEK3C",
+     "archive_url": "https://web.archive.org/web/20250223123134id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 133350,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": false,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": false,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20250223123134.html.gz"
+    },
+    {
+     "timestamp": "20250326144852",
+     "digest": "GEYQMLAWFQCNMSBRUVNFHRPGCPJG4F4M",
+     "archive_url": "https://web.archive.org/web/20250326144852id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 134587,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": false,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": false,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20250326144852.html.gz"
+    },
+    {
+     "timestamp": "20250613102130",
+     "digest": "OT7UMM5IBXRSVC3CQS5XRVUX2CZIEQMD",
+     "archive_url": "https://web.archive.org/web/20250613102130id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 147693,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20250613102130.html.gz"
+    },
+    {
+     "timestamp": "20250907082210",
+     "digest": "WVINCGZPQOJ4ONUQLJUA2QYKOEU6W5CZ",
+     "archive_url": "https://web.archive.org/web/20250907082210id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 159855,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20250907082210.html.gz"
+    },
+    {
+     "timestamp": "20251002033229",
+     "digest": "XN3KEB24O3OZI3SMYI3HCLRHAC2RFGFN",
+     "archive_url": "https://web.archive.org/web/20251002033229id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 174765,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20251002033229.html.gz"
+    },
+    {
+     "timestamp": "20260113122628",
+     "digest": "XFQ64ABB2YJONPKU2CC6Y6RM5HAUABUS",
+     "archive_url": "https://web.archive.org/web/20260113122628id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 179501,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20260113122628.html.gz"
+    },
+    {
+     "timestamp": "20260419083150",
+     "digest": "DMUABHG4KTM6LFZ5YWCQ77OQEL7QHR37",
+     "archive_url": "https://web.archive.org/web/20260419083150id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 551720,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20260419083150.html.gz"
+    },
+    {
+     "timestamp": "20260608082319",
+     "digest": "AYGW5E2A255IKTLO6Z7OXSL6SOEWWOXX",
+     "archive_url": "https://web.archive.org/web/20260608082319id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 563860,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20260608082319.html.gz"
+    },
+    {
+     "timestamp": "20260821155254",
+     "digest": "6MAWULWN3WA4NEQFJ5JLVQBTDDEXWVAQ",
+     "archive_url": "https://web.archive.org/web/20260821155254id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 447002,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20260821155254.html.gz"
+    },
+    {
+     "timestamp": "20261030110231",
+     "digest": "AYWTGKQ3TQU35QSCK3BPJBD322JWNQ47",
+     "archive_url": "https://web.archive.org/web/20261030110231id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 358364,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20261030110231.html.gz"
+    },
+    {
+     "timestamp": "20261031053554",
+     "digest": "BMDSAQA6SSUNOS6AWGGMMC3UASRDFU43",
+     "archive_url": "https://web.archive.org/web/20261031053554id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 368924,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20261031053554.html.gz"
+    },
+    {
+     "timestamp": "20261110130405",
+     "digest": "AH55WPO5MX6N6UCGSR22P2JRGBZ4SIIG",
+     "archive_url": "https://web.archive.org/web/20261110130405id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 371150,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20261110130405.html.gz"
+    },
+    {
+     "timestamp": "20261112055914",
+     "digest": "VBXD4XJHKQ7HEHAZYTCQJVFN65HX3MTI",
+     "archive_url": "https://web.archive.org/web/20261112055914id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 373803,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20261112055914.html.gz"
+    },
+    {
+     "timestamp": "20261114055155",
+     "digest": "JLC3JYYEVAKEDFUG4QFEAMNXS7RD4AFT",
+     "archive_url": "https://web.archive.org/web/20261114055155id_/https://docs.ondo.finance/addresses",
+     "status": 200,
+     "bytes": 349895,
+     "present": {
+      "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": true,
+      "0x2826989983e3a66f0622132d019c2ae173eb6a43": true,
+      "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": true,
+      "0xf16c188c2d411627d39655a60409ec6707d3d5e8": true,
+      "0x3501883a646f1f8417bcb62162372550954d618f": true
+     },
+     "file": "pages/ondo_20261114055155.html.gz"
+    }
+   ]
+  },
+  "superstate": {
+   "url": "https://docs.superstate.com/investors/smart-contracts",
+   "asset": "USTB",
+   "addresses": [
+    "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf"
+   ],
+   "live": {
+    "fetched_at": "2026-11-30T00:27:33Z",
+    "status": 200,
+    "final_url": "https://docs.superstate.com/investors/smart-contracts",
+    "bytes": 778949,
+    "sha256": "284f481fed655322beb9d7e8ca59634b7fab819aa0e17bb163419c09bbe62f53",
+    "present": {
+     "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+    },
+    "file": "pages/superstate_live.html.gz"
+   },
+   "cdx": {
+    "status": 200,
+    "n_captures": 69
+   },
+   "n_distinct_versions": 68,
+   "versions": [
+    {
+     "timestamp": "20260512101301",
+     "digest": "YO4FDGOAKS7XGR7JAR2OVO64JQDWXGBC",
+     "archive_url": "https://web.archive.org/web/20260512101301id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 627676,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260512101301.html.gz"
+    },
+    {
+     "timestamp": "20260610070403",
+     "digest": "BCWIYRHALHBEB3FBWWEOU3CTHHX5QYDT",
+     "archive_url": "https://web.archive.org/web/20260610070403id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 686249,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260610070403.html.gz"
+    },
+    {
+     "timestamp": "20260626155127",
+     "digest": "E5BD63VFBR2M3ANZVFAYT7KPP7RMAOK5",
+     "archive_url": "https://web.archive.org/web/20260626155127id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 681866,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260626155127.html.gz"
+    },
+    {
+     "timestamp": "20260713005503",
+     "digest": "KAY4TGETUEFM3H423IYOJGQT4TF2SWBP",
+     "archive_url": "https://web.archive.org/web/20260713005503id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 695868,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260713005503.html.gz"
+    },
+    {
+     "timestamp": "20260725154455",
+     "digest": "IAXW7HYBYU6L446KVEMLKVXKZZ6AAKWC",
+     "archive_url": "https://web.archive.org/web/20260725154455id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 734418,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260725154455.html.gz"
+    },
+    {
+     "timestamp": "20260727093256",
+     "digest": "QTKFHEKVT6EU2JACXR5BKLWJCURA3CC2",
+     "archive_url": "https://web.archive.org/web/20260727093256id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 734418,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260727093256.html.gz"
+    },
+    {
+     "timestamp": "20260803094909",
+     "digest": "ICFQ6GNFLRYM6OTMOYXO6R2HFDEWFJF3",
+     "archive_url": "https://web.archive.org/web/20260803094909id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 734516,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260803094909.html.gz"
+    },
+    {
+     "timestamp": "20260803094922",
+     "digest": "52KQ4NJWR26WPGFQA7GXBXZTC6LBFO5M",
+     "archive_url": "https://web.archive.org/web/20260803094922id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 734516,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260803094922.html.gz"
+    },
+    {
+     "timestamp": "20260803094924",
+     "digest": "QYBVEPOH7M6U2EZMBUH4WJIM2BWRO3O3",
+     "archive_url": "https://web.archive.org/web/20260803094924id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 734516,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260803094924.html.gz"
+    },
+    {
+     "timestamp": "20260826053531",
+     "digest": "X3WF6UQLLJZMR2U4STZ37Z3MHQHHVPM5",
+     "archive_url": "https://web.archive.org/web/20260826053531id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 807540,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260826053531.html.gz"
+    },
+    {
+     "timestamp": "20260918104856",
+     "digest": "ILZOAZEDUSWUJEKOO4ONJXYZHPGBTZNQ",
+     "archive_url": "https://web.archive.org/web/20260918104856id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 808464,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260918104856.html.gz"
+    },
+    {
+     "timestamp": "20260918132013",
+     "digest": "FFK7SHXH2XIAAYZPU6PVLHEHEK3JHVY7",
+     "archive_url": "https://web.archive.org/web/20260918132013id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 808665,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260918132013.html.gz"
+    },
+    {
+     "timestamp": "20260918140654",
+     "digest": "QWDKS7BIGB7MOUOO3RXWKZU743MJ7YDB",
+     "archive_url": "https://web.archive.org/web/20260918140654id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 808665,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260918140654.html.gz"
+    },
+    {
+     "timestamp": "20260920050022",
+     "digest": "GVOAGGKXEGOLUBGKRI4WUQ6J2BLQ57LT",
+     "archive_url": "https://web.archive.org/web/20260920050022id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 808665,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260920050022.html.gz"
+    },
+    {
+     "timestamp": "20260921055718",
+     "digest": "3AOJ5YF3MPU5KKF63NYLFR5HHE62FVLH",
+     "archive_url": "https://web.archive.org/web/20260921055718id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 808666,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260921055718.html.gz"
+    },
+    {
+     "timestamp": "20260922011448",
+     "digest": "FIZIO36IYNBHT3VGO4RTRRUV24EHSZQM",
+     "archive_url": "https://web.archive.org/web/20260922011448id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 808623,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260922011448.html.gz"
+    },
+    {
+     "timestamp": "20260923015952",
+     "digest": "MAGGMZ5OBDAPNGCNWLV7HZLF62MN7TI5",
+     "archive_url": "https://web.archive.org/web/20260923015952id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 808666,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260923015952.html.gz"
+    },
+    {
+     "timestamp": "20260926034641",
+     "digest": "HASC56JQ2VWMWDSTN2RDDJVKNXWAQE4G",
+     "archive_url": "https://web.archive.org/web/20260926034641id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 807823,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260926034641.html.gz"
+    },
+    {
+     "timestamp": "20260927033721",
+     "digest": "ATSU3X743NRAT6UL7TQURYLUYPN6IEYZ",
+     "archive_url": "https://web.archive.org/web/20260927033721id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 807823,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260927033721.html.gz"
+    },
+    {
+     "timestamp": "20260928033719",
+     "digest": "KN6LAS5OZQB33723HAARUTWU567L3DPH",
+     "archive_url": "https://web.archive.org/web/20260928033719id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 807737,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260928033719.html.gz"
+    },
+    {
+     "timestamp": "20260929034959",
+     "digest": "4E7S7XPRSBUU5ZB7XQCFMWBQDRV67Z5X",
+     "archive_url": "https://web.archive.org/web/20260929034959id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 807678,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20260929034959.html.gz"
+    },
+    {
+     "timestamp": "20261003040419",
+     "digest": "FYTAOHLJSANSKGDX4HLKV5TLBH3DCFR2",
+     "archive_url": "https://web.archive.org/web/20261003040419id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 814636,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261003040419.html.gz"
+    },
+    {
+     "timestamp": "20261004034527",
+     "digest": "7VDLEXVXJZ3GHLBJXDIJJVUNJBPA7H6M",
+     "archive_url": "https://web.archive.org/web/20261004034527id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 814720,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261004034527.html.gz"
+    },
+    {
+     "timestamp": "20261005041027",
+     "digest": "B4O7AYQB4UCK4N5MHZKWO7PP7GBLATWA",
+     "archive_url": "https://web.archive.org/web/20261005041027id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 814721,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261005041027.html.gz"
+    },
+    {
+     "timestamp": "20261006040155",
+     "digest": "GERO4H57SNYLPFRXJEOPPEKEF36VPXSY",
+     "archive_url": "https://web.archive.org/web/20261006040155id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 814721,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261006040155.html.gz"
+    },
+    {
+     "timestamp": "20261008041330",
+     "digest": "7XYPLYVE64EZNO2GWQ57E6EPIHBS76KA",
+     "archive_url": "https://web.archive.org/web/20261008041330id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 814978,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261008041330.html.gz"
+    },
+    {
+     "timestamp": "20261009042444",
+     "digest": "ATMSVZOW3WCIZOT3IAJKUBGKTD474WH4",
+     "archive_url": "https://web.archive.org/web/20261009042444id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 815064,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261009042444.html.gz"
+    },
+    {
+     "timestamp": "20261011041118",
+     "digest": "DCGPXQBMIZQLFVBPWNZHWW5US6SX5I5T",
+     "archive_url": "https://web.archive.org/web/20261011041118id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 814978,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261011041118.html.gz"
+    },
+    {
+     "timestamp": "20261012035031",
+     "digest": "S67UDXF5OFGDMN2ZF3AK654VGCOWDVTP",
+     "archive_url": "https://web.archive.org/web/20261012035031id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 815064,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261012035031.html.gz"
+    },
+    {
+     "timestamp": "20261013040401",
+     "digest": "H4H4UCAGF5COD2IVSGNTG6J72YKCNEWS",
+     "archive_url": "https://web.archive.org/web/20261013040401id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 815065,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261013040401.html.gz"
+    },
+    {
+     "timestamp": "20261015043521",
+     "digest": "PAQAXRHD6ZUCA3N36OSPP53RVXWEBWNR",
+     "archive_url": "https://web.archive.org/web/20261015043521id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 814979,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261015043521.html.gz"
+    },
+    {
+     "timestamp": "20261016041904",
+     "digest": "I7WCG6SI4U77DWFRO62SQUVAYW2EYB7Z",
+     "archive_url": "https://web.archive.org/web/20261016041904id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 817720,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261016041904.html.gz"
+    },
+    {
+     "timestamp": "20261017042709",
+     "digest": "AYA3F3LYMN6QJZOKHBGM4XFNRO7YRD4V",
+     "archive_url": "https://web.archive.org/web/20261017042709id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 817716,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261017042709.html.gz"
+    },
+    {
+     "timestamp": "20261018045857",
+     "digest": "B7KCIDTRZFSZGI5FBFR3QQ4MRHBDW65J",
+     "archive_url": "https://web.archive.org/web/20261018045857id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 817717,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261018045857.html.gz"
+    },
+    {
+     "timestamp": "20261019060757",
+     "digest": "JCOLDJSIBJWXZIXNS7SY3JLA76XD6ITV",
+     "archive_url": "https://web.archive.org/web/20261019060757id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 817631,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261019060757.html.gz"
+    },
+    {
+     "timestamp": "20261019082721",
+     "digest": "YK2D2BZRQ5GKKTKJOJBCCUN54HWP2FBF",
+     "archive_url": "https://web.archive.org/web/20261019082721id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 817631,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261019082721.html.gz"
+    },
+    {
+     "timestamp": "20261019131104",
+     "digest": "FOSA66CIXIM4SDRM3FAYC7TNRNH7XQE4",
+     "archive_url": "https://web.archive.org/web/20261019131104id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 817631,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261019131104.html.gz"
+    },
+    {
+     "timestamp": "20261019132326",
+     "digest": "5XU44P7VFXHTVZAQ2ILDSOJZZDOCWHTR",
+     "archive_url": "https://web.archive.org/web/20261019132326id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 817631,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261019132326.html.gz"
+    },
+    {
+     "timestamp": "20261020044806",
+     "digest": "SYWRN7EL5HZ2UFJCTQFTHUK74TH6ND5D",
+     "archive_url": "https://web.archive.org/web/20261020044806id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835574,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261020044806.html.gz"
+    },
+    {
+     "timestamp": "20261021040635",
+     "digest": "X25RDVFXXVQE4UT4VXQS2HV4DCOUIRUO",
+     "archive_url": "https://web.archive.org/web/20261021040635id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835571,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261021040635.html.gz"
+    },
+    {
+     "timestamp": "20261022040308",
+     "digest": "LYFXNBJFDTNO332VMA77MOQ3VWM23X56",
+     "archive_url": "https://web.archive.org/web/20261022040308id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835572,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261022040308.html.gz"
+    },
+    {
+     "timestamp": "20261023043453",
+     "digest": "7DCICPR3KPWYZXLB5S7PEGVDALXGOR5Z",
+     "archive_url": "https://web.archive.org/web/20261023043453id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835856,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261023043453.html.gz"
+    },
+    {
+     "timestamp": "20261024043843",
+     "digest": "ZUON4PWSLFTG6IHHXA7SNGQZERNIXB2O",
+     "archive_url": "https://web.archive.org/web/20261024043843id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835854,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261024043843.html.gz"
+    },
+    {
+     "timestamp": "20261025042440",
+     "digest": "26HON22DQ2HVKCDXCZMNY5FM4F744ZWW",
+     "archive_url": "https://web.archive.org/web/20261025042440id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835855,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261025042440.html.gz"
+    },
+    {
+     "timestamp": "20261026041626",
+     "digest": "466LVBTJMYZIVYRHFW6JUOTCQSD6HI2J",
+     "archive_url": "https://web.archive.org/web/20261026041626id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835855,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261026041626.html.gz"
+    },
+    {
+     "timestamp": "20261027043931",
+     "digest": "BDXFWA2S5RBI7DI3ZFKXPRPFLXYSCW5C",
+     "archive_url": "https://web.archive.org/web/20261027043931id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835855,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261027043931.html.gz"
+    },
+    {
+     "timestamp": "20261028043825",
+     "digest": "54Q6RSTNPVR4FH4NK7LJ4PSNARYCXFFK",
+     "archive_url": "https://web.archive.org/web/20261028043825id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835956,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261028043825.html.gz"
+    },
+    {
+     "timestamp": "20261029044312",
+     "digest": "SWB2ZMBFO77CQHDO6JJRD5VJYDCND52G",
+     "archive_url": "https://web.archive.org/web/20261029044312id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 835956,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261029044312.html.gz"
+    },
+    {
+     "timestamp": "20261101043942",
+     "digest": "EXJ7NZA7WGDDKMLVET344KZPQCA2C7TF",
+     "archive_url": "https://web.archive.org/web/20261101043942id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759319,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261101043942.html.gz"
+    },
+    {
+     "timestamp": "20261102041536",
+     "digest": "PUH6PHKZCNVUOCARIIEHDIG5UUSQ7JNU",
+     "archive_url": "https://web.archive.org/web/20261102041536id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759320,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261102041536.html.gz"
+    },
+    {
+     "timestamp": "20261105040303",
+     "digest": "OE6PZZUNIOKOKS4A6K44VT6VF2OZ2HQI",
+     "archive_url": "https://web.archive.org/web/20261105040303id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759361,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261105040303.html.gz"
+    },
+    {
+     "timestamp": "20261106041858",
+     "digest": "KTDJWZEQ2EB74LI6G2AE4X5SMDZQ4P3T",
+     "archive_url": "https://web.archive.org/web/20261106041858id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759275,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261106041858.html.gz"
+    },
+    {
+     "timestamp": "20261107041251",
+     "digest": "TTLWV7R5SGD36VRS3YFSZQCAQA34BZBA",
+     "archive_url": "https://web.archive.org/web/20261107041251id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759436,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261107041251.html.gz"
+    },
+    {
+     "timestamp": "20261108035829",
+     "digest": "7WWYEGVKLV66QJXEXC5EU6TTV2BVLE3Y",
+     "archive_url": "https://web.archive.org/web/20261108035829id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759436,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261108035829.html.gz"
+    },
+    {
+     "timestamp": "20261109040445",
+     "digest": "KOPMVME6UGMPXBVU76WCM2Y7SMQAFZTZ",
+     "archive_url": "https://web.archive.org/web/20261109040445id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759307,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261109040445.html.gz"
+    },
+    {
+     "timestamp": "20261110043355",
+     "digest": "4PD5NYDFLZLFZVP3U3ZZNT6MX5YYEVJG",
+     "archive_url": "https://web.archive.org/web/20261110043355id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759436,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261110043355.html.gz"
+    },
+    {
+     "timestamp": "20261110134115",
+     "digest": "LKBUIKAIY4PJLNWMEKU6DGCFZRPS5R2W",
+     "archive_url": "https://web.archive.org/web/20261110134115id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759436,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261110134115.html.gz"
+    },
+    {
+     "timestamp": "20261111044303",
+     "digest": "JNIU3CESBYMLLKLKWE4M2HNX6IGWUVKA",
+     "archive_url": "https://web.archive.org/web/20261111044303id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759436,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261111044303.html.gz"
+    },
+    {
+     "timestamp": "20261112041838",
+     "digest": "L54QWIG6TI7527XQWVMHYTN62B4VV4QD",
+     "archive_url": "https://web.archive.org/web/20261112041838id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759350,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261112041838.html.gz"
+    },
+    {
+     "timestamp": "20261113042815",
+     "digest": "THLDTXGUGQA7F5DD6EAQ5FUZL644AQGP",
+     "archive_url": "https://web.archive.org/web/20261113042815id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 759350,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261113042815.html.gz"
+    },
+    {
+     "timestamp": "20261113194427",
+     "digest": "JAI72FKPB4RWFMR3UHTLMWEELFT4MNOM",
+     "archive_url": "https://web.archive.org/web/20261113194427id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 761517,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261113194427.html.gz"
+    },
+    {
+     "timestamp": "20261117045455",
+     "digest": "ATY7YDCHAAJXAUKS42UV2L3XEGRIV247",
+     "archive_url": "https://web.archive.org/web/20261117045455id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 775341,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261117045455.html.gz"
+    },
+    {
+     "timestamp": "20261119060452",
+     "digest": "CQO4BVOYD4ZR6NNNWSNYZXG4OVRNO7V6",
+     "archive_url": "https://web.archive.org/web/20261119060452id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 777407,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261119060452.html.gz"
+    },
+    {
+     "timestamp": "20261120041708",
+     "digest": "2LQZ2WYFQBTVHHIHCKBCNGPF57G4ORLO",
+     "archive_url": "https://web.archive.org/web/20261120041708id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 777364,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261120041708.html.gz"
+    },
+    {
+     "timestamp": "20261120043710",
+     "digest": "YAJH2VTZP7AGI7OP3HP24BYAE5TM4HR7",
+     "archive_url": "https://web.archive.org/web/20261120043710id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 777364,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261120043710.html.gz"
+    },
+    {
+     "timestamp": "20261120050011",
+     "digest": "MEEJF74KLL7R4E3PYUHTYZ4ZFESQBHJM",
+     "archive_url": "https://web.archive.org/web/20261120050011id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 777364,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261120050011.html.gz"
+    },
+    {
+     "timestamp": "20261122035540",
+     "digest": "UJX7M3UVDK6A4O4U6MCXHFIJPGB2U6OU",
+     "archive_url": "https://web.archive.org/web/20261122035540id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 777749,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261122035540.html.gz"
+    },
+    {
+     "timestamp": "20261124052644",
+     "digest": "NZDWWNVH6IPURKDYFSZ2KUGD5IYEOCLA",
+     "archive_url": "https://web.archive.org/web/20261124052644id_/https://docs.superstate.com/investors/smart-contracts",
+     "status": 200,
+     "bytes": 778225,
+     "present": {
+      "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": true
+     },
+     "file": "pages/superstate_20261124052644.html.gz"
+    }
+   ]
+  },
+  "circle": {
+   "url": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "asset": "USYC",
+   "addresses": [
+    "0xee35f963bfc71b51ec95147f26c030d674ea30e6",
+    "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d",
+    "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a",
+    "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5"
+   ],
+   "live": {
+    "fetched_at": "2026-11-30T00:31:30Z",
+    "status": 200,
+    "final_url": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+    "bytes": 170535,
+    "sha256": "68da34ea45fb6876fe46ed0469c7ac550a4b688f6d63daab57853f244886217b",
+    "present": {
+     "0xee35f963bfc71b51ec95147f26c030d674ea30e6": true,
+     "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": true,
+     "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": false,
+     "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": false
+    },
+    "file": "pages/circle_live.html.gz"
+   },
+   "cdx": {
+    "status": 200,
+    "n_captures": 10
+   },
+   "n_distinct_versions": 8,
+   "versions": [
+    {
+     "timestamp": "20250623223939",
+     "digest": "LMVODDU6HXTYRGQTXJAJA2Z26DYCSSFB",
+     "archive_url": "https://web.archive.org/web/20250623223939id_/https://developers.circle.com/tokenized/usyc/smart-contracts",
+     "status": 200,
+     "bytes": 182229,
+     "present": {
+      "0xee35f963bfc71b51ec95147f26c030d674ea30e6": false,
+      "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": false,
+      "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": true,
+      "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": false
+     },
+     "file": "pages/circle_20250623223939.html.gz"
+    },
+    {
+     "timestamp": "20250917060526",
+     "digest": "R7NKFQOUTTWWLFNGEH6LCEFJZ6RAXQ26",
+     "archive_url": "https://web.archive.org/web/20250917060526id_/https://developers.circle.com/tokenized/usyc/smart-contracts",
+     "status": 200,
+     "bytes": 209641,
+     "present": {
+      "0xee35f963bfc71b51ec95147f26c030d674ea30e6": false,
+      "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": false,
+      "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": true,
+      "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": false
+     },
+     "file": "pages/circle_20250917060526.html.gz"
+    },
+    {
+     "timestamp": "20260113065714",
+     "digest": "R7D7WA43ESIYD2RCZNVO7OJCCRHC5QA4",
+     "archive_url": "https://web.archive.org/web/20260113065714id_/https://developers.circle.com/tokenized/usyc/smart-contracts",
+     "status": 200,
+     "bytes": 517858,
+     "present": {
+      "0xee35f963bfc71b51ec95147f26c030d674ea30e6": true,
+      "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": false,
+      "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": false,
+      "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": true
+     },
+     "file": "pages/circle_20260113065714.html.gz"
+    },
+    {
+     "timestamp": "20260513165536",
+     "digest": "ZVSJJ3UGKLWO3QQHS5Z6PCZW6YS6QKVF",
+     "archive_url": "https://web.archive.org/web/20260513165536id_/https://developers.circle.com/tokenized/usyc/smart-contracts",
+     "status": 200,
+     "bytes": 656945,
+     "present": {
+      "0xee35f963bfc71b51ec95147f26c030d674ea30e6": true,
+      "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": true,
+      "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": false,
+      "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": false
+     },
+     "file": "pages/circle_20260513165536.html.gz"
+    },
+    {
+     "timestamp": "20260909095417",
+     "digest": "P44GO74EL2K5QGWXACUYVTFTLI3CDWIM",
+     "archive_url": "https://web.archive.org/web/20260909095417id_/https://developers.circle.com/tokenized/usyc/smart-contracts",
+     "status": 200,
+     "bytes": 305333,
+     "present": {
+      "0xee35f963bfc71b51ec95147f26c030d674ea30e6": true,
+      "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": true,
+      "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": false,
+      "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": false
+     },
+     "file": "pages/circle_20260909095417.html.gz"
+    },
+    {
+     "timestamp": "20260909095421",
+     "digest": "VYGA4HKRPSSOZEBWC3M4GLGL663L2JZH",
+     "archive_url": "https://web.archive.org/web/20260909095421id_/https://developers.circle.com/tokenized/usyc/smart-contracts",
+     "status": 200,
+     "bytes": 305333,
+     "present": {
+      "0xee35f963bfc71b51ec95147f26c030d674ea30e6": true,
+      "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": true,
+      "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": false,
+      "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": false
+     },
+     "file": "pages/circle_20260909095421.html.gz"
+    },
+    {
+     "timestamp": "20261108080617",
+     "digest": "SLDJXVA2QMMC73ZSETQY2PGB2V6NSWIR",
+     "archive_url": "https://web.archive.org/web/20261108080617id_/https://developers.circle.com/tokenized/usyc/smart-contracts",
+     "status": 200,
+     "bytes": 180488,
+     "present": {
+      "0xee35f963bfc71b51ec95147f26c030d674ea30e6": true,
+      "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": true,
+      "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": false,
+      "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": false
+     },
+     "file": "pages/circle_20261108080617.html.gz"
+    },
+    {
+     "timestamp": "20261114055030",
+     "digest": "CTJCA7NJXL63WYYD2SLX5DTRQ4OCVDVC",
+     "archive_url": "https://web.archive.org/web/20261114055030id_/https://developers.circle.com/tokenized/usyc/smart-contracts",
+     "status": 200,
+     "bytes": 178456,
+     "present": {
+      "0xee35f963bfc71b51ec95147f26c030d674ea30e6": true,
+      "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": true,
+      "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": false,
+      "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": false
+     },
+     "file": "pages/circle_20261114055030.html.gz"
+    }
+   ]
+  },
+  "midas": {
+   "url": "https://docs.midas.app/resources/smart-contracts-registry",
+   "asset": "mTBILL",
+   "addresses": [
+    "0x99361435420711723af805f08187c9e6bf796683",
+    "0x569d7dccbf6923350521ecbc28a555a500c4f0ec",
+    "0x9b2c5e30e3b1f6369fc746a1c1e47277396af15d",
+    "0xac14a14f578c143625fc8f54218911e8f634184d",
+    "0x0d89c1c4799353f3805a3e6c4e1cbbb83217d123"
+   ],
+   "live": {
+    "fetched_at": "2026-11-30T00:32:01Z",
+    "status": 403,
+    "final_url": "https://docs.midas.app/resources/smart-contracts-registry",
+    "bytes": 3355,
+    "sha256": "26902ea7801a49dcae8cee65fa259a1fa68f7d31b07c3fc2fb27bb6301d136e9",
+    "present": {
+     "0x99361435420711723af805f08187c9e6bf796683": false,
+     "0x569d7dccbf6923350521ecbc28a555a500c4f0ec": false,
+     "0x9b2c5e30e3b1f6369fc746a1c1e47277396af15d": false,
+     "0xac14a14f578c143625fc8f54218911e8f634184d": false,
+     "0x0d89c1c4799353f3805a3e6c4e1cbbb83217d123": false
+    },
+    "file": "pages/midas_live.html.gz"
+   },
+   "cdx": {
+    "status": 200,
+    "n_captures": 3
+   },
+   "n_distinct_versions": 2,
+   "versions": [
+    {
+     "timestamp": "20261008055319",
+     "digest": "4QFAULWPBL4O4MSZXAT4OHRQUSODCO63",
+     "archive_url": "https://web.archive.org/web/20261008055319id_/https://docs.midas.app/resources/smart-contracts-registry",
+     "status": 200,
+     "bytes": 2208342,
+     "present": {
+      "0x99361435420711723af805f08187c9e6bf796683": true,
+      "0x569d7dccbf6923350521ecbc28a555a500c4f0ec": true,
+      "0x9b2c5e30e3b1f6369fc746a1c1e47277396af15d": true,
+      "0xac14a14f578c143625fc8f54218911e8f634184d": true,
+      "0x0d89c1c4799353f3805a3e6c4e1cbbb83217d123": true
+     },
+     "file": "pages/midas_20261008055319.html.gz"
+    },
+    {
+     "timestamp": "20261110143749",
+     "digest": "VR74QTMT4NCNUCFIOZTGGFXU6DMHHDCE",
+     "archive_url": "https://web.archive.org/web/20261110143749id_/https://docs.midas.app/resources/smart-contracts-registry",
+     "status": 200,
+     "bytes": 1932763,
+     "present": {
+      "0x99361435420711723af805f08187c9e6bf796683": true,
+      "0x569d7dccbf6923350521ecbc28a555a500c4f0ec": true,
+      "0x9b2c5e30e3b1f6369fc746a1c1e47277396af15d": true,
+      "0xac14a14f578c143625fc8f54218911e8f634184d": true,
+      "0x0d89c1c4799353f3805a3e6c4e1cbbb83217d123": true
+     },
+     "file": "pages/midas_20261110143749.html.gz"
+    }
+   ]
+  }
+ },
+ "explorer": {
+  "0xccadea5cc24204995a98daa056c37bd5207fd0c5": {
+   "fetched_at": "2026-11-30T00:32:13Z",
+   "status": 200,
+   "title": "Maseer: Deployer | Address: 0xccadea5c...5207fd0c5 | Etherscan"
+  },
+  "0x151f7c3fb28bc6f858d67a5e298b7b4f57592b54": {
+   "fetched_at": "2026-11-30T00:32:16Z",
+   "status": 200,
+   "title": "Address: 0x151f7c3f...f57592b54 | Etherscan"
+  },
+  "0x000000000004444c5dc75cb358380d2e3de08a90": {
+   "fetched_at": "2026-11-30T00:32:19Z",
+   "status": 200,
+   "title": "Uniswap V4: Pool Manager | Address: 0x00000000...e3de08a90 | Etherscan"
+  },
+  "0x3154cf16ccdb4c6d922629664174b904d80f2c35": {
+   "fetched_at": "2026-11-30T00:32:22Z",
+   "status": 200,
+   "title": "Base: Base Bridge | Address: 0x3154cf16...4d80f2c35 | Etherscan"
+  },
+  "0x6522b05fe48d274f14559e0391be3675e6a1ac91": {
+   "fetched_at": "2026-11-30T00:32:26Z",
+   "status": 200,
+   "title": "CACHE Gold: Old Backed Treasury | Address: 0x6522b05f...5e6a1ac91 | Etherscan"
+  },
+  "0x69088d25a635d22dcbe7c4a5c7707b9cc64bd114": {
+   "fetched_at": "2026-11-30T00:32:29Z",
+   "status": 200,
+   "title": "Elixir: deUSD Mint and Redeem | Address: 0x69088d25...cc64bd114 | Etherscan"
+  },
+  "0x1dd7950c266fb1be96180a8fdb0591f70200e018": {
+   "fetched_at": "2026-11-30T00:32:31Z",
+   "status": 200,
+   "title": "Address: 0x1dd7950c...70200e018 | Etherscan"
+  },
+  "0x57f5e098cad7a3d1eed53991d4d66c45c9af7812": {
+   "fetched_at": "2026-11-30T00:32:34Z",
+   "status": 200,
+   "title": "Mountain Protocol: wUSDM Token | Address: 0x57f5e098...5c9af7812 | Etherscan"
+  },
+  "0x569d7dccbf6923350521ecbc28a555a500c4f0ec": {
+   "fetched_at": "2026-11-30T00:32:37Z",
+   "status": 200,
+   "title": "Midas: Instant Redemption Vault | Address: 0x569d7dcc...500c4f0ec | Etherscan"
+  },
+  "0xdd82875f0840aad58a455a70b88eed9f59cec7c7": {
+   "fetched_at": "2026-11-30T00:32:40Z",
+   "status": 200,
+   "title": "Usual: Treasury | Address: 0xdd82875f...f59cec7c7 | Etherscan"
+  },
+  "0xba12222222228d8ba445958a75a0704d566bf2c8": {
+   "fetched_at": "2026-11-30T00:32:43Z",
+   "status": 200,
+   "title": "Balancer: Vault | Address: 0xba122222...d566bf2c8 | Etherscan"
+  },
+  "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": {
+   "fetched_at": "2026-11-30T00:32:46Z",
+   "status": 200,
+   "title": "Address: 0x5c73e1cf...653513b7a | Etherscan"
+  },
+  "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": {
+   "fetched_at": "2026-11-30T00:32:48Z",
+   "status": 200,
+   "title": "Address: 0x5575a88b...65f16afd5 | Etherscan"
+  },
+  "0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a": {
+   "fetched_at": "2026-11-30T00:32:51Z",
+   "status": 200,
+   "title": "Address: 0xdd50c053...9ec5f2e8a | Etherscan"
+  }
+ },
+ "collected_at_end": "2026-11-30T00:32:53Z"
+}

@@ -1,0 +1,28 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=docs.midas.app%2Fresources%2Fsmart-contracts-registry&output=json&from=2024&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Clength",
+ "status": 200,
+ "fetched_at": "2026-11-30T00:32:03Z",
+ "rows": [
+  {
+   "timestamp": "20261006092906",
+   "original": "http://docs.midas.app/resources/smart-contracts-registry",
+   "statuscode": "301",
+   "digest": "5DRT63SU3DRVKVD47BM3NSKP7VRNNADG",
+   "length": "465"
+  },
+  {
+   "timestamp": "20261008055319",
+   "original": "https://docs.midas.app/resources/smart-contracts-registry",
+   "statuscode": "200",
+   "digest": "4QFAULWPBL4O4MSZXAT4OHRQUSODCO63",
+   "length": "152043"
+  },
+  {
+   "timestamp": "20261110143749",
+   "original": "https://docs.midas.app/resources/smart-contracts-registry",
+   "statuscode": "200",
+   "digest": "VR74QTMT4NCNUCFIOZTGGFXU6DMHHDCE",
+   "length": "150315"
+  }
+ ]
+}

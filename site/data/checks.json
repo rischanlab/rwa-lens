@@ -1,0 +1,702 @@
+{
+ "note": "Every file listed here is served next to the page; its hash is also in SHA256SUMS.",
+ "files": {
+  "events/ATT_2026-08.csv": {
+   "sha256": "dd06556f0f48a5f1c389162089dc1907c79cb6deed5b04331027c6413310ed76",
+   "rows": 0,
+   "source": "data/events_2026-08/ATT.csv"
+  },
+  "events/BUIDL_2026-08.csv": {
+   "sha256": "75ab8eee411ba5795aab36c328c29139341e56311406f069c5727f4b36fea039",
+   "rows": 731,
+   "source": "data/events_2026-08/BUIDL.csv"
+  },
+  "events/CANA_2026-08.csv": {
+   "sha256": "35f3888cb8a6887adf63b064fe1d782a9cf548accd7eabc1a43e92516c1b6d8f",
+   "rows": 800,
+   "source": "data/events_2026-08/CANA.csv"
+  },
+  "events/CGT_2026-08.csv": {
+   "sha256": "f3e1755fccb6285f880fd267686c263f41d4c8605376a79445f7e32b21efe0bb",
+   "rows": 1,
+   "source": "data/events_2026-08/CGT.csv"
+  },
+  "events/FDIT_2026-08.csv": {
+   "sha256": "aac2c46109354445442a97b0af835f41d2e46f9dbfd5a84130ccee7626eacd4b",
+   "rows": 17,
+   "source": "data/events_2026-08/FDIT.csv"
+  },
+  "events/HLSCOPE_2026-08.csv": {
+   "sha256": "dd06556f0f48a5f1c389162089dc1907c79cb6deed5b04331027c6413310ed76",
+   "rows": 0,
+   "source": "data/events_2026-08/HLSCOPE.csv"
+  },
+  "events/OUSG_2026-08.csv": {
+   "sha256": "d923da5cb37715935bed70b75a76719cd44b24485bb284bc274827d359917688",
+   "rows": 29,
+   "source": "data/events_2026-08/OUSG.csv"
+  },
+  "events/RCOIN_2026-08.csv": {
+   "sha256": "dd06556f0f48a5f1c389162089dc1907c79cb6deed5b04331027c6413310ed76",
+   "rows": 0,
+   "source": "data/events_2026-08/RCOIN.csv"
+  },
+  "events/STBT_2026-08.csv": {
+   "sha256": "8911e45bb414691b3e2b931be6e2e9055e93f708d3e3c157b6321f6cde884504",
+   "rows": 139,
+   "source": "data/events_2026-08/STBT.csv"
+  },
+  "events/TBILL_2026-08.csv": {
+   "sha256": "e7cf8bb56ab35bb29e6029c692c65046ff2e2bc4973934e7accf91483119a059",
+   "rows": 62,
+   "source": "data/events_2026-08/TBILL.csv"
+  },
+  "events/USDM_2026-08.csv": {
+   "sha256": "b52c71d0e4ef27b97f779a7894751e41f0200ca60a894377c918c03f95481f46",
+   "rows": 103,
+   "source": "data/events_2026-08/USDM.csv"
+  },
+  "events/USTB_2026-08.csv": {
+   "sha256": "bdbbb062a74938ab5de49fab273382fd30c8a5d289c871ae09cd3291226163a3",
+   "rows": 2452,
+   "source": "data/events_2026-08/USTB.csv"
+  },
+  "events/USYC_2026-08.csv": {
+   "sha256": "07281e893826c4709541428f9ce962e99464423cac89ffdc9c0eb5f96fe6222b",
+   "rows": 112,
+   "source": "data/events_2026-08/USYC.csv"
+  },
+  "events/ZTLN_2026-08.csv": {
+   "sha256": "dd06556f0f48a5f1c389162089dc1907c79cb6deed5b04331027c6413310ed76",
+   "rows": 0,
+   "source": "data/events_2026-08/ZTLN.csv"
+  },
+  "events/mTBILL_2026-08.csv": {
+   "sha256": "a8c49e6e125dca0d6250d6f1255161c5a7b17bff755ad82021d5e91dbdfd2c1c",
+   "rows": 282,
+   "source": "data/events_2026-08/mTBILL.csv"
+  }
+ },
+ "event_months": [
+  {
+   "symbol": "ATT",
+   "uid": "ethereum:0x90d53b872ce6421122b41a290acdd22a5ed931bd",
+   "month": "2026-08",
+   "file": "events/ATT_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 0,
+   "issuers": [],
+   "roles": [],
+   "panel": {
+    "n_creation": 0,
+    "n_destruction": 0,
+    "n_issuer_linked": 0,
+    "n_residual": 0,
+    "n_unresolved": 0,
+    "v_creation": "0.0",
+    "v_destruction": "0.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "0.0",
+    "v_unresolved": "0.0",
+    "n_all": 0,
+    "supply": 1825.32150863,
+    "t_all": 0,
+    "t_res": 0
+   }
+  },
+  {
+   "symbol": "BUIDL",
+   "uid": "ethereum:0x7712c34205737192402172409a8f7ccef8aa2aec",
+   "month": "2026-08",
+   "file": "events/BUIDL_2026-08.csv",
+   "decimals": 6,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 731,
+   "issuers": [],
+   "roles": [],
+   "panel": {
+    "n_creation": 695,
+    "n_destruction": 2,
+    "n_issuer_linked": 0,
+    "n_residual": 34,
+    "n_unresolved": 0,
+    "v_creation": "2995252.4",
+    "v_destruction": "16000000.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "22115514.919999998",
+    "v_unresolved": "0.0",
+    "n_all": 731,
+    "supply": 211864943.860349,
+    "t_all": 0.19404232984904854,
+    "t_res": 0.10438496580433554
+   }
+  },
+  {
+   "symbol": "CANA",
+   "uid": "ethereum:0x01995a697752266d8e748738aaa3f06464b8350b",
+   "month": "2026-08",
+   "file": "events/CANA_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 800,
+   "issuers": [
+    "0xccadea5cc24204995a98daa056c37bd5207fd0c5"
+   ],
+   "roles": [
+    {
+     "address": "0xccadea5cc24204995a98daa056c37bd5207fd0c5",
+     "label": "Maseer: Deployer",
+     "role": "issuer"
+    },
+    {
+     "address": "0x151f7c3fb28bc6f858d67a5e298b7b4f57592b54",
+     "label": "Uniswap V2: CANA-AJNA",
+     "role": "intermediary"
+    },
+    {
+     "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+     "label": "Uniswap V4: Pool Manager",
+     "role": "intermediary"
+    },
+    {
+     "address": "0x3154cf16ccdb4c6d922629664174b904d80f2c35",
+     "label": "Base: Base Bridge",
+     "role": "intermediary"
+    }
+   ],
+   "panel": {
+    "n_creation": 0,
+    "n_destruction": 0,
+    "n_issuer_linked": 0,
+    "n_residual": 800,
+    "n_unresolved": 0,
+    "v_creation": "0.0",
+    "v_destruction": "0.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "2864.9815675531477",
+    "v_unresolved": "0.0",
+    "n_all": 800,
+    "supply": 30837.417783566332,
+    "t_all": 0.09290601397500715,
+    "t_res": 0.09290601397500715
+   }
+  },
+  {
+   "symbol": "CGT",
+   "uid": "ethereum:0xf5238462e7235c7b62811567e63dd17d12c2eaa0",
+   "month": "2026-08",
+   "file": "events/CGT_2026-08.csv",
+   "decimals": 8,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 1,
+   "issuers": [
+    "0x6522b05fe48d274f14559e0391be3675e6a1ac91"
+   ],
+   "roles": [
+    {
+     "address": "0x6522b05fe48d274f14559e0391be3675e6a1ac91",
+     "label": "CACHE Gold: Old Backed Treasury",
+     "role": "issuer"
+    }
+   ],
+   "panel": {
+    "n_creation": 0,
+    "n_destruction": 0,
+    "n_issuer_linked": 0,
+    "n_residual": 1,
+    "n_unresolved": 0,
+    "v_creation": "0.0",
+    "v_destruction": "0.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "1.76e-6",
+    "v_unresolved": "0.0",
+    "n_all": 1,
+    "supply": 100771.01,
+    "t_all": 1.746534047837766e-11,
+    "t_res": 1.746534047837766e-11
+   }
+  },
+  {
+   "symbol": "FDIT",
+   "uid": "ethereum:0x48ab4e39ac59f4e88974804b04a991b3a402717f",
+   "month": "2026-08",
+   "file": "events/FDIT_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 17,
+   "issuers": [],
+   "roles": [],
+   "panel": {
+    "n_creation": 4,
+    "n_destruction": 5,
+    "n_issuer_linked": 0,
+    "n_residual": 8,
+    "n_unresolved": 0,
+    "v_creation": "217517.13999999998",
+    "v_destruction": "16439314.79",
+    "v_issuer_linked": "0.0",
+    "v_residual": "32656827.93",
+    "v_unresolved": "0.0",
+    "n_all": 17,
+    "supply": 47065431.52,
+    "t_all": 1.0477681446316844,
+    "t_res": 0.693860161807351
+   }
+  },
+  {
+   "symbol": "HLSCOPE",
+   "uid": "ethereum:0xda2ffa104356688e74d9340519b8c17f00d7752e",
+   "month": "2026-08",
+   "file": "events/HLSCOPE_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 0,
+   "issuers": [],
+   "roles": [
+    {
+     "address": "0x69088d25a635d22dcbe7c4a5c7707b9cc64bd114",
+     "label": "Elixir: deUSD Mint and Redeem",
+     "role": "intermediary"
+    }
+   ],
+   "panel": {
+    "n_creation": 0,
+    "n_destruction": 0,
+    "n_issuer_linked": 0,
+    "n_residual": 0,
+    "n_unresolved": 0,
+    "v_creation": "0.0",
+    "v_destruction": "0.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "0.0",
+    "v_unresolved": "0.0",
+    "n_all": 0,
+    "supply": 159.936826,
+    "t_all": 0,
+    "t_res": 0
+   }
+  },
+  {
+   "symbol": "OUSG",
+   "uid": "ethereum:0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+   "month": "2026-08",
+   "file": "events/OUSG_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 29,
+   "issuers": [
+    "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+    "0x2826989983e3a66f0622132d019c2ae173eb6a43",
+    "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d",
+    "0xf16c188c2d411627d39655a60409ec6707d3d5e8",
+    "0x3501883a646f1f8417bcb62162372550954d618f"
+   ],
+   "roles": [
+    {
+     "address": "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+     "label": "OUSG_InstantManager",
+     "role": "issuer"
+    },
+    {
+     "address": "0x2826989983e3a66f0622132d019c2ae173eb6a43",
+     "label": "OUSGInstantManager (legacy)",
+     "role": "issuer"
+    },
+    {
+     "address": "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d",
+     "label": "OUSG Recipient, for manual redemptions",
+     "role": "issuer"
+    },
+    {
+     "address": "0xf16c188c2d411627d39655a60409ec6707d3d5e8",
+     "label": "OUSGManager (legacy)",
+     "role": "issuer"
+    },
+    {
+     "address": "0x3501883a646f1f8417bcb62162372550954d618f",
+     "label": "CashManager (legacy)",
+     "role": "issuer"
+    },
+    {
+     "address": "0x1dd7950c266fb1be96180a8fdb0591f70200e018",
+     "label": "Flux Finance: fOUSG Token",
+     "role": "intermediary"
+    }
+   ],
+   "panel": {
+    "n_creation": 7,
+    "n_destruction": 9,
+    "n_issuer_linked": 10,
+    "n_residual": 3,
+    "n_unresolved": 0,
+    "v_creation": "40611.56158154907",
+    "v_destruction": "264264.44260365213",
+    "v_issuer_linked": "264264.4426036521",
+    "v_residual": "67827.75122766188",
+    "v_unresolved": "0.0",
+    "n_all": 29,
+    "supply": 1205046.6744795376,
+    "t_all": 0.5285838395360272,
+    "t_res": 0.0562864100321731
+   }
+  },
+  {
+   "symbol": "RCOIN",
+   "uid": "ethereum:0x252739487c1fa66eaeae7ced41d6358ab2a6bca9",
+   "month": "2026-08",
+   "file": "events/RCOIN_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 0,
+   "issuers": [],
+   "roles": [],
+   "panel": {
+    "n_creation": 0,
+    "n_destruction": 0,
+    "n_issuer_linked": 0,
+    "n_residual": 0,
+    "n_unresolved": 0,
+    "v_creation": "0.0",
+    "v_destruction": "0.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "0.0",
+    "v_unresolved": "0.0",
+    "n_all": 0,
+    "supply": 452082.77458404,
+    "t_all": 0,
+    "t_res": 0
+   }
+  },
+  {
+   "symbol": "STBT",
+   "uid": "ethereum:0x530824da86689c9c17cdc2871ff29b058345b44a",
+   "month": "2026-08",
+   "file": "events/STBT_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 139,
+   "issuers": [],
+   "roles": [],
+   "panel": {
+    "n_creation": 2,
+    "n_destruction": 1,
+    "n_issuer_linked": 0,
+    "n_residual": 136,
+    "n_unresolved": 0,
+    "v_creation": "64267.3885",
+    "v_destruction": "50000.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "98351.80133633048",
+    "v_unresolved": "0.0",
+    "n_all": 139,
+    "supply": 20400471.719851214,
+    "t_all": 0.010422268306150773,
+    "t_res": 0.0048210552523953
+   }
+  },
+  {
+   "symbol": "TBILL",
+   "uid": "ethereum:0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a",
+   "month": "2026-08",
+   "file": "events/TBILL_2026-08.csv",
+   "decimals": 6,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 62,
+   "issuers": [
+    "0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a"
+   ],
+   "roles": [
+    {
+     "address": "0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a",
+     "label": "the TBILL token contract itself",
+     "role": "issuer"
+    }
+   ],
+   "panel": {
+    "n_creation": 10,
+    "n_destruction": 20,
+    "n_issuer_linked": 16,
+    "n_residual": 16,
+    "n_unresolved": 0,
+    "v_creation": "9717534.606536",
+    "v_destruction": "11913577.577257",
+    "v_issuer_linked": "8544007.577257",
+    "v_residual": "8178613.285144",
+    "v_unresolved": "0.0",
+    "n_all": 62,
+    "supply": 18653320.398425,
+    "t_all": 2.0561343625144834,
+    "t_res": 0.43845348229983566
+   }
+  },
+  {
+   "symbol": "USDM",
+   "uid": "ethereum:0x59d9356e565ab3a36dd77763fc0d87feaf85508c",
+   "month": "2026-08",
+   "file": "events/USDM_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 103,
+   "issuers": [],
+   "roles": [
+    {
+     "address": "0x57f5e098cad7a3d1eed53991d4d66c45c9af7812",
+     "label": "Mountain Protocol: wUSDM Token",
+     "role": "intermediary"
+    }
+   ],
+   "panel": {
+    "n_creation": 2,
+    "n_destruction": 0,
+    "n_issuer_linked": 0,
+    "n_residual": 101,
+    "n_unresolved": 0,
+    "v_creation": "2049.205148094131",
+    "v_destruction": "0.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "17361.886539527077",
+    "v_unresolved": "0.0",
+    "n_all": 103,
+    "supply": 490822.86757058476,
+    "t_all": 0.039548058923374665,
+    "t_res": 0.03537301883561952
+   }
+  },
+  {
+   "symbol": "USTB",
+   "uid": "ethereum:0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e",
+   "month": "2026-08",
+   "file": "events/USTB_2026-08.csv",
+   "decimals": 6,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 2452,
+   "issuers": [
+    "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf"
+   ],
+   "roles": [
+    {
+     "address": "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf",
+     "label": "USTB RedemptionIdle Proxy",
+     "role": "issuer"
+    },
+    {
+     "address": "0x569d7dccbf6923350521ecbc28a555a500c4f0ec",
+     "label": "Midas: Instant Redemption Vault",
+     "role": "intermediary"
+    }
+   ],
+   "panel": {
+    "n_creation": 205,
+    "n_destruction": 775,
+    "n_issuer_linked": 722,
+    "n_residual": 750,
+    "n_unresolved": 0,
+    "v_creation": "21601934.428556003",
+    "v_destruction": "31054808.605738003",
+    "v_issuer_linked": "7947433.764596001",
+    "v_residual": "14378208.303695",
+    "v_unresolved": "0.0",
+    "n_all": 2452,
+    "supply": 56843667.511008,
+    "t_all": 1.3190982986462718,
+    "t_res": 0.2529430090152189
+   }
+  },
+  {
+   "symbol": "USYC",
+   "uid": "ethereum:0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+   "month": "2026-08",
+   "file": "events/USYC_2026-08.csv",
+   "decimals": 6,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 112,
+   "issuers": [
+    "0xee35f963bfc71b51ec95147f26c030d674ea30e6",
+    "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d",
+    "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a",
+    "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5"
+   ],
+   "roles": [
+    {
+     "address": "0xee35f963bfc71b51ec95147f26c030d674ea30e6",
+     "label": "Teller (USDC)",
+     "role": "issuer"
+    },
+    {
+     "address": "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d",
+     "label": "Cross Chain Teller (USDC)",
+     "role": "issuer"
+    },
+    {
+     "address": "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a",
+     "label": "Teller (USDC), September 2025",
+     "role": "issuer"
+    },
+    {
+     "address": "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5",
+     "label": "Cross Chain Teller (USDC), January 2026",
+     "role": "issuer"
+    },
+    {
+     "address": "0xdd82875f0840aad58a455a70b88eed9f59cec7c7",
+     "label": "Usual: Treasury",
+     "role": "intermediary"
+    }
+   ],
+   "panel": {
+    "n_creation": 39,
+    "n_destruction": 45,
+    "n_issuer_linked": 0,
+    "n_residual": 28,
+    "n_unresolved": 0,
+    "v_creation": "181583692.051374",
+    "v_destruction": "222467149.366137",
+    "v_issuer_linked": "0.0",
+    "v_residual": "19123273.018042",
+    "v_unresolved": "0.0",
+    "n_all": 112,
+    "supply": 38809332.514843,
+    "t_all": 10.903926633463895,
+    "t_res": 0.4927493409150523
+   }
+  },
+  {
+   "symbol": "ZTLN",
+   "uid": "ethereum:0x917991d52aa2fc1b5612a6aa5e4e81d580f97532",
+   "month": "2026-08",
+   "file": "events/ZTLN_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 0,
+   "issuers": [],
+   "roles": [
+    {
+     "address": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+     "label": "Balancer: Vault",
+     "role": "intermediary"
+    }
+   ],
+   "panel": {
+    "n_creation": 0,
+    "n_destruction": 0,
+    "n_issuer_linked": 0,
+    "n_residual": 0,
+    "n_unresolved": 0,
+    "v_creation": "0.0",
+    "v_destruction": "0.0",
+    "v_issuer_linked": "0.0",
+    "v_residual": "0.0",
+    "v_unresolved": "0.0",
+    "n_all": 0,
+    "supply": 150000000,
+    "t_all": 0,
+    "t_res": 0
+   }
+  },
+  {
+   "symbol": "mTBILL",
+   "uid": "ethereum:0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "month": "2026-08",
+   "file": "events/mTBILL_2026-08.csv",
+   "decimals": 18,
+   "blocks": [
+    25656293,
+    25878704
+   ],
+   "n_all": 282,
+   "issuers": [
+    "0x99361435420711723af805f08187c9e6bf796683",
+    "0x569d7dccbf6923350521ecbc28a555a500c4f0ec",
+    "0x9b2c5e30e3b1f6369fc746a1c1e47277396af15d",
+    "0xac14a14f578c143625fc8f54218911e8f634184d",
+    "0x0d89c1c4799353f3805a3e6c4e1cbbb83217d123"
+   ],
+   "roles": [
+    {
+     "address": "0x99361435420711723af805f08187c9e6bf796683",
+     "label": "mTBILL Issuance vault",
+     "role": "issuer"
+    },
+    {
+     "address": "0x569d7dccbf6923350521ecbc28a555a500c4f0ec",
+     "label": "mTBILL Instant Redemption vault",
+     "role": "issuer"
+    },
+    {
+     "address": "0x9b2c5e30e3b1f6369fc746a1c1e47277396af15d",
+     "label": "mEDGE Redemption Vault",
+     "role": "issuer"
+    },
+    {
+     "address": "0xac14a14f578c143625fc8f54218911e8f634184d",
+     "label": "mMEV Redemption Vault",
+     "role": "issuer"
+    },
+    {
+     "address": "0x0d89c1c4799353f3805a3e6c4e1cbbb83217d123",
+     "label": "mBASIS Instant Redemption vault",
+     "role": "issuer"
+    }
+   ],
+   "panel": {
+    "n_creation": 48,
+    "n_destruction": 109,
+    "n_issuer_linked": 59,
+    "n_residual": 66,
+    "n_unresolved": 0,
+    "v_creation": "21583695.02933855",
+    "v_destruction": "4401665.585718034",
+    "v_issuer_linked": "16116.879632533957",
+    "v_residual": "7191772.765869392",
+    "v_unresolved": "0.0",
+    "n_all": 282,
+    "supply": 66953700.9477803,
+    "t_all": 0.4957642339509681,
+    "t_res": 0.10741411847387682
+   }
+  }
+ ]
+}

@@ -1,0 +1,1627 @@
+{
+ "collected": [
+  "2026-11-30T00:26:29Z",
+  "2026-11-30T00:32:53Z"
+ ],
+ "note": "Evidence types follow the manifest. Archive marks come from Internet Archive captures of the cited page listed by its CDX API since January 2024; a version is a capture whose content digest differs from the previous capture's. An address counts as listed when its hexadecimal string appears in the captured HTML, ignoring case. Collected with data/web_evidence/collect.py.",
+ "roles": [
+  {
+   "chain": "ethereum",
+   "token_contract": "0x01995a697752266d8e748738aaa3f06464b8350b",
+   "token_symbol": "CANA",
+   "role_address": "0xccadea5cc24204995a98daa056c37bd5207fd0c5",
+   "claimed_role": "issuer",
+   "label": "Maseer: Deployer",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0xccadea5cc24204995a98daa056c37bd5207fd0c5",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Maseer: Deployer' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cMaseer: Deployer\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x01995a697752266d8e748738aaa3f06464b8350b",
+   "token_symbol": "CANA",
+   "role_address": "0x151f7c3fb28bc6f858d67a5e298b7b4f57592b54",
+   "claimed_role": "intermediary",
+   "label": "Uniswap V2: CANA-AJNA",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0x151f7c3fb28bc6f858d67a5e298b7b4f57592b54",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-10",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Uniswap V2: CANA-AJNA' confirmed on 2026-11-10. Third-party label, not issuer-published. On 2026-11-30 the Etherscan page title carried no name tag; the page body was not parsed.",
+   "last_checked": "2026-11-10",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: no name tag"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x01995a697752266d8e748738aaa3f06464b8350b",
+   "token_symbol": "CANA",
+   "role_address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+   "claimed_role": "intermediary",
+   "label": "Uniswap V4: Pool Manager",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0x000000000004444c5dc75cb358380d2e3de08a90",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Uniswap V4: Pool Manager' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cUniswap V4: Pool Manager\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x01995a697752266d8e748738aaa3f06464b8350b",
+   "token_symbol": "CANA",
+   "role_address": "0x3154cf16ccdb4c6d922629664174b904d80f2c35",
+   "claimed_role": "intermediary",
+   "label": "Base: Base Bridge",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0x3154cf16ccdb4c6d922629664174b904d80f2c35",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Base: Base Bridge' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cBase: Base Bridge\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0xf5238462e7235c7b62811567e63dd17d12c2eaa0",
+   "token_symbol": "CGT",
+   "role_address": "0x6522b05fe48d274f14559e0391be3675e6a1ac91",
+   "claimed_role": "issuer",
+   "label": "CACHE Gold: Old Backed Treasury",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0x6522b05fe48d274f14559e0391be3675e6a1ac91",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'CACHE Gold: Old Backed Treasury' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cCACHE Gold: Old Backed Treasury\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0xda2ffa104356688e74d9340519b8c17f00d7752e",
+   "token_symbol": "HLSCOPE",
+   "role_address": "0x69088d25a635d22dcbe7c4a5c7707b9cc64bd114",
+   "claimed_role": "intermediary",
+   "label": "Elixir: deUSD Mint and Redeem",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0x69088d25a635d22dcbe7c4a5c7707b9cc64bd114",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Elixir: deUSD Mint and Redeem' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cElixir: deUSD Mint and Redeem\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+   "token_symbol": "OUSG",
+   "role_address": "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+   "claimed_role": "issuer",
+   "label": "OUSG_InstantManager",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://docs.ondo.finance/addresses",
+   "archived_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_current_page",
+   "notes": "Listed as OUSG_InstantManager on Ondo's live page on 2026-11-30 and in every Internet Archive capture from 2025-06-13 on; absent from the seven earlier captures (2024-02-24 to 2025-03-26).",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20240224192743",
+      "archive_url": "https://web.archive.org/web/20240224192743/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20240303204231",
+      "archive_url": "https://web.archive.org/web/20240303204231/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20240615171921",
+      "archive_url": "https://web.archive.org/web/20240615171921/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20240909083242",
+      "archive_url": "https://web.archive.org/web/20240909083242/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20241211063111",
+      "archive_url": "https://web.archive.org/web/20241211063111/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20250223123134",
+      "archive_url": "https://web.archive.org/web/20250223123134/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20250326144852",
+      "archive_url": "https://web.archive.org/web/20250326144852/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20250613102130",
+      "archive_url": "https://web.archive.org/web/20250613102130/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250907082210",
+      "archive_url": "https://web.archive.org/web/20250907082210/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20251002033229",
+      "archive_url": "https://web.archive.org/web/20251002033229/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260113122628",
+      "archive_url": "https://web.archive.org/web/20260113122628/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260419083150",
+      "archive_url": "https://web.archive.org/web/20260419083150/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260608082319",
+      "archive_url": "https://web.archive.org/web/20260608082319/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260821155254",
+      "archive_url": "https://web.archive.org/web/20260821155254/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261030110231",
+      "archive_url": "https://web.archive.org/web/20261030110231/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261031053554",
+      "archive_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261110130405",
+      "archive_url": "https://web.archive.org/web/20261110130405/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261112055914",
+      "archive_url": "https://web.archive.org/web/20261112055914/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261114055155",
+      "archive_url": "https://web.archive.org/web/20261114055155/https://docs.ondo.finance/addresses",
+      "present": true
+     }
+    ],
+    "summary": "in 12 of 19 archived versions (2025-06 to 2026-11); listed on the live page on 2026-11-30",
+    "n_captures": 19
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+   "token_symbol": "OUSG",
+   "role_address": "0x2826989983e3a66f0622132d019c2ae173eb6a43",
+   "claimed_role": "issuer",
+   "label": "OUSGInstantManager (legacy)",
+   "evidence_type": "official_issuer_deprecated",
+   "primary_url": "https://docs.ondo.finance/addresses",
+   "archived_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "2025-04-07",
+   "verification_status": "verified_current_page_legacy_section",
+   "notes": "Listed as OUSGInstantManager (Legacy) in the Legacy section of the live page on 2026-11-30, deprecated 7 Apr 2025, before the panel window; present in every Internet Archive capture from 2024-06-15 on.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20240224192743",
+      "archive_url": "https://web.archive.org/web/20240224192743/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20240303204231",
+      "archive_url": "https://web.archive.org/web/20240303204231/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20240615171921",
+      "archive_url": "https://web.archive.org/web/20240615171921/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20240909083242",
+      "archive_url": "https://web.archive.org/web/20240909083242/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20241211063111",
+      "archive_url": "https://web.archive.org/web/20241211063111/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250223123134",
+      "archive_url": "https://web.archive.org/web/20250223123134/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250326144852",
+      "archive_url": "https://web.archive.org/web/20250326144852/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250613102130",
+      "archive_url": "https://web.archive.org/web/20250613102130/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250907082210",
+      "archive_url": "https://web.archive.org/web/20250907082210/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20251002033229",
+      "archive_url": "https://web.archive.org/web/20251002033229/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260113122628",
+      "archive_url": "https://web.archive.org/web/20260113122628/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260419083150",
+      "archive_url": "https://web.archive.org/web/20260419083150/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260608082319",
+      "archive_url": "https://web.archive.org/web/20260608082319/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260821155254",
+      "archive_url": "https://web.archive.org/web/20260821155254/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261030110231",
+      "archive_url": "https://web.archive.org/web/20261030110231/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261031053554",
+      "archive_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261110130405",
+      "archive_url": "https://web.archive.org/web/20261110130405/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261112055914",
+      "archive_url": "https://web.archive.org/web/20261112055914/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261114055155",
+      "archive_url": "https://web.archive.org/web/20261114055155/https://docs.ondo.finance/addresses",
+      "present": true
+     }
+    ],
+    "summary": "in 17 of 19 archived versions (2024-06 to 2026-11); listed on the live page on 2026-11-30",
+    "n_captures": 19
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+   "token_symbol": "OUSG",
+   "role_address": "0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d",
+   "claimed_role": "issuer",
+   "label": "OUSG Recipient, for manual redemptions",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://docs.ondo.finance/addresses",
+   "archived_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_current_page",
+   "notes": "Listed as OUSG Recipient on Ondo's live page on 2026-11-30 and in every Internet Archive capture from 2025-06-13 on; absent from the seven earlier captures.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20240224192743",
+      "archive_url": "https://web.archive.org/web/20240224192743/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20240303204231",
+      "archive_url": "https://web.archive.org/web/20240303204231/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20240615171921",
+      "archive_url": "https://web.archive.org/web/20240615171921/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20240909083242",
+      "archive_url": "https://web.archive.org/web/20240909083242/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20241211063111",
+      "archive_url": "https://web.archive.org/web/20241211063111/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20250223123134",
+      "archive_url": "https://web.archive.org/web/20250223123134/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20250326144852",
+      "archive_url": "https://web.archive.org/web/20250326144852/https://docs.ondo.finance/addresses",
+      "present": false
+     },
+     {
+      "timestamp": "20250613102130",
+      "archive_url": "https://web.archive.org/web/20250613102130/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250907082210",
+      "archive_url": "https://web.archive.org/web/20250907082210/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20251002033229",
+      "archive_url": "https://web.archive.org/web/20251002033229/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260113122628",
+      "archive_url": "https://web.archive.org/web/20260113122628/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260419083150",
+      "archive_url": "https://web.archive.org/web/20260419083150/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260608082319",
+      "archive_url": "https://web.archive.org/web/20260608082319/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260821155254",
+      "archive_url": "https://web.archive.org/web/20260821155254/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261030110231",
+      "archive_url": "https://web.archive.org/web/20261030110231/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261031053554",
+      "archive_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261110130405",
+      "archive_url": "https://web.archive.org/web/20261110130405/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261112055914",
+      "archive_url": "https://web.archive.org/web/20261112055914/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261114055155",
+      "archive_url": "https://web.archive.org/web/20261114055155/https://docs.ondo.finance/addresses",
+      "present": true
+     }
+    ],
+    "summary": "in 12 of 19 archived versions (2025-06 to 2026-11); listed on the live page on 2026-11-30",
+    "n_captures": 19
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+   "token_symbol": "OUSG",
+   "role_address": "0xf16c188c2d411627d39655a60409ec6707d3d5e8",
+   "claimed_role": "issuer",
+   "label": "OUSGManager (legacy)",
+   "evidence_type": "official_issuer_deprecated",
+   "primary_url": "https://docs.ondo.finance/addresses",
+   "archived_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "2024-04-15",
+   "verification_status": "verified_current_page_legacy_section",
+   "notes": "Listed as OUSGManager (Legacy) in the Legacy section of the live page on 2026-11-30, deprecated 15 Apr 2024, before the panel window; present in all 19 Internet Archive versions from 2024-02-24 on.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20240224192743",
+      "archive_url": "https://web.archive.org/web/20240224192743/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20240303204231",
+      "archive_url": "https://web.archive.org/web/20240303204231/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20240615171921",
+      "archive_url": "https://web.archive.org/web/20240615171921/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20240909083242",
+      "archive_url": "https://web.archive.org/web/20240909083242/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20241211063111",
+      "archive_url": "https://web.archive.org/web/20241211063111/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250223123134",
+      "archive_url": "https://web.archive.org/web/20250223123134/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250326144852",
+      "archive_url": "https://web.archive.org/web/20250326144852/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250613102130",
+      "archive_url": "https://web.archive.org/web/20250613102130/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250907082210",
+      "archive_url": "https://web.archive.org/web/20250907082210/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20251002033229",
+      "archive_url": "https://web.archive.org/web/20251002033229/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260113122628",
+      "archive_url": "https://web.archive.org/web/20260113122628/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260419083150",
+      "archive_url": "https://web.archive.org/web/20260419083150/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260608082319",
+      "archive_url": "https://web.archive.org/web/20260608082319/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260821155254",
+      "archive_url": "https://web.archive.org/web/20260821155254/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261030110231",
+      "archive_url": "https://web.archive.org/web/20261030110231/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261031053554",
+      "archive_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261110130405",
+      "archive_url": "https://web.archive.org/web/20261110130405/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261112055914",
+      "archive_url": "https://web.archive.org/web/20261112055914/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261114055155",
+      "archive_url": "https://web.archive.org/web/20261114055155/https://docs.ondo.finance/addresses",
+      "present": true
+     }
+    ],
+    "summary": "in 19 of 19 archived versions (2024-02 to 2026-11); listed on the live page on 2026-11-30",
+    "n_captures": 19
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+   "token_symbol": "OUSG",
+   "role_address": "0x3501883a646f1f8417bcb62162372550954d618f",
+   "claimed_role": "issuer",
+   "label": "CashManager (legacy)",
+   "evidence_type": "official_issuer_deprecated",
+   "primary_url": "https://docs.ondo.finance/addresses",
+   "archived_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "2023-12-13",
+   "verification_status": "verified_current_page_legacy_section",
+   "notes": "Listed as CashManager (Legacy) in the Legacy section of the live page on 2026-11-30, deprecated 13 Dec 2023, before the panel window; present in all 19 Internet Archive versions from 2024-02-24 on.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20240224192743",
+      "archive_url": "https://web.archive.org/web/20240224192743/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20240303204231",
+      "archive_url": "https://web.archive.org/web/20240303204231/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20240615171921",
+      "archive_url": "https://web.archive.org/web/20240615171921/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20240909083242",
+      "archive_url": "https://web.archive.org/web/20240909083242/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20241211063111",
+      "archive_url": "https://web.archive.org/web/20241211063111/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250223123134",
+      "archive_url": "https://web.archive.org/web/20250223123134/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250326144852",
+      "archive_url": "https://web.archive.org/web/20250326144852/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250613102130",
+      "archive_url": "https://web.archive.org/web/20250613102130/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20250907082210",
+      "archive_url": "https://web.archive.org/web/20250907082210/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20251002033229",
+      "archive_url": "https://web.archive.org/web/20251002033229/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260113122628",
+      "archive_url": "https://web.archive.org/web/20260113122628/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260419083150",
+      "archive_url": "https://web.archive.org/web/20260419083150/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260608082319",
+      "archive_url": "https://web.archive.org/web/20260608082319/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20260821155254",
+      "archive_url": "https://web.archive.org/web/20260821155254/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261030110231",
+      "archive_url": "https://web.archive.org/web/20261030110231/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261031053554",
+      "archive_url": "https://web.archive.org/web/20261031053554/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261110130405",
+      "archive_url": "https://web.archive.org/web/20261110130405/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261112055914",
+      "archive_url": "https://web.archive.org/web/20261112055914/https://docs.ondo.finance/addresses",
+      "present": true
+     },
+     {
+      "timestamp": "20261114055155",
+      "archive_url": "https://web.archive.org/web/20261114055155/https://docs.ondo.finance/addresses",
+      "present": true
+     }
+    ],
+    "summary": "in 19 of 19 archived versions (2024-02 to 2026-11); listed on the live page on 2026-11-30",
+    "n_captures": 19
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+   "token_symbol": "OUSG",
+   "role_address": "0x1dd7950c266fb1be96180a8fdb0591f70200e018",
+   "claimed_role": "intermediary",
+   "label": "Flux Finance: fOUSG Token",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0x1dd7950c266fb1be96180a8fdb0591f70200e018",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-10",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Flux Finance: fOUSG Token' confirmed on 2026-11-10. Third-party label, not issuer-published. On 2026-11-30 the Etherscan page title carried no name tag; the page body was not parsed.",
+   "last_checked": "2026-11-10",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: no name tag"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a",
+   "token_symbol": "TBILL",
+   "role_address": "0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a",
+   "claimed_role": "issuer",
+   "label": "the TBILL token contract itself",
+   "evidence_type": "not_known",
+   "primary_url": "unknown",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-10",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "no_source_recorded",
+   "notes": "The TBILL token contract itself; the registry records no document for treating it as an issuer address.",
+   "last_checked": "2026-11-10"
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x59d9356e565ab3a36dd77763fc0d87feaf85508c",
+   "token_symbol": "USDM",
+   "role_address": "0x57f5e098cad7a3d1eed53991d4d66c45c9af7812",
+   "claimed_role": "intermediary",
+   "label": "Mountain Protocol: wUSDM Token",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0x57f5e098cad7a3d1eed53991d4d66c45c9af7812",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Mountain Protocol: wUSDM Token' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cMountain Protocol: wUSDM Token\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e",
+   "token_symbol": "USTB",
+   "role_address": "0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf",
+   "claimed_role": "issuer",
+   "label": "USTB RedemptionIdle Proxy",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://docs.superstate.com/investors/smart-contracts",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_current_page",
+   "notes": "Listed as USTB RedemptionIdle Proxy, Ethereum Mainnet, on Superstate's live page on 2026-11-30 and in all 68 distinct Internet Archive versions from 2026-05-12 on (none earlier).",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20260512101301",
+      "archive_url": "https://web.archive.org/web/20260512101301/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260610070403",
+      "archive_url": "https://web.archive.org/web/20260610070403/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260626155127",
+      "archive_url": "https://web.archive.org/web/20260626155127/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260713005503",
+      "archive_url": "https://web.archive.org/web/20260713005503/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260725154455",
+      "archive_url": "https://web.archive.org/web/20260725154455/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260727093256",
+      "archive_url": "https://web.archive.org/web/20260727093256/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260803094909",
+      "archive_url": "https://web.archive.org/web/20260803094909/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260803094922",
+      "archive_url": "https://web.archive.org/web/20260803094922/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260803094924",
+      "archive_url": "https://web.archive.org/web/20260803094924/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260826053531",
+      "archive_url": "https://web.archive.org/web/20260826053531/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260918104856",
+      "archive_url": "https://web.archive.org/web/20260918104856/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260918132013",
+      "archive_url": "https://web.archive.org/web/20260918132013/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260918140654",
+      "archive_url": "https://web.archive.org/web/20260918140654/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260920050022",
+      "archive_url": "https://web.archive.org/web/20260920050022/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260921055718",
+      "archive_url": "https://web.archive.org/web/20260921055718/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260922011448",
+      "archive_url": "https://web.archive.org/web/20260922011448/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260923015952",
+      "archive_url": "https://web.archive.org/web/20260923015952/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260926034641",
+      "archive_url": "https://web.archive.org/web/20260926034641/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260927033721",
+      "archive_url": "https://web.archive.org/web/20260927033721/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260928033719",
+      "archive_url": "https://web.archive.org/web/20260928033719/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260929034959",
+      "archive_url": "https://web.archive.org/web/20260929034959/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261003040419",
+      "archive_url": "https://web.archive.org/web/20261003040419/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261004034527",
+      "archive_url": "https://web.archive.org/web/20261004034527/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261005041027",
+      "archive_url": "https://web.archive.org/web/20261005041027/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261006040155",
+      "archive_url": "https://web.archive.org/web/20261006040155/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261008041330",
+      "archive_url": "https://web.archive.org/web/20261008041330/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261009042444",
+      "archive_url": "https://web.archive.org/web/20261009042444/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261011041118",
+      "archive_url": "https://web.archive.org/web/20261011041118/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261012035031",
+      "archive_url": "https://web.archive.org/web/20261012035031/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261013040401",
+      "archive_url": "https://web.archive.org/web/20261013040401/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261015043521",
+      "archive_url": "https://web.archive.org/web/20261015043521/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261016041904",
+      "archive_url": "https://web.archive.org/web/20261016041904/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261017042709",
+      "archive_url": "https://web.archive.org/web/20261017042709/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261018045857",
+      "archive_url": "https://web.archive.org/web/20261018045857/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261019060757",
+      "archive_url": "https://web.archive.org/web/20261019060757/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261019082721",
+      "archive_url": "https://web.archive.org/web/20261019082721/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261019131104",
+      "archive_url": "https://web.archive.org/web/20261019131104/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261019132326",
+      "archive_url": "https://web.archive.org/web/20261019132326/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261020044806",
+      "archive_url": "https://web.archive.org/web/20261020044806/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261021040635",
+      "archive_url": "https://web.archive.org/web/20261021040635/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261022040308",
+      "archive_url": "https://web.archive.org/web/20261022040308/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261023043453",
+      "archive_url": "https://web.archive.org/web/20261023043453/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261024043843",
+      "archive_url": "https://web.archive.org/web/20261024043843/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261025042440",
+      "archive_url": "https://web.archive.org/web/20261025042440/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261026041626",
+      "archive_url": "https://web.archive.org/web/20261026041626/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261027043931",
+      "archive_url": "https://web.archive.org/web/20261027043931/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261028043825",
+      "archive_url": "https://web.archive.org/web/20261028043825/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261029044312",
+      "archive_url": "https://web.archive.org/web/20261029044312/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261101043942",
+      "archive_url": "https://web.archive.org/web/20261101043942/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261102041536",
+      "archive_url": "https://web.archive.org/web/20261102041536/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261105040303",
+      "archive_url": "https://web.archive.org/web/20261105040303/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261106041858",
+      "archive_url": "https://web.archive.org/web/20261106041858/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261107041251",
+      "archive_url": "https://web.archive.org/web/20261107041251/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261108035829",
+      "archive_url": "https://web.archive.org/web/20261108035829/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261109040445",
+      "archive_url": "https://web.archive.org/web/20261109040445/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261110043355",
+      "archive_url": "https://web.archive.org/web/20261110043355/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261110134115",
+      "archive_url": "https://web.archive.org/web/20261110134115/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261111044303",
+      "archive_url": "https://web.archive.org/web/20261111044303/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261112041838",
+      "archive_url": "https://web.archive.org/web/20261112041838/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261113042815",
+      "archive_url": "https://web.archive.org/web/20261113042815/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261113194427",
+      "archive_url": "https://web.archive.org/web/20261113194427/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261117045455",
+      "archive_url": "https://web.archive.org/web/20261117045455/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261119060452",
+      "archive_url": "https://web.archive.org/web/20261119060452/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261120041708",
+      "archive_url": "https://web.archive.org/web/20261120041708/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261120043710",
+      "archive_url": "https://web.archive.org/web/20261120043710/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261120050011",
+      "archive_url": "https://web.archive.org/web/20261120050011/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261122035540",
+      "archive_url": "https://web.archive.org/web/20261122035540/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261124052644",
+      "archive_url": "https://web.archive.org/web/20261124052644/https://docs.superstate.com/investors/smart-contracts",
+      "present": true
+     }
+    ],
+    "summary": "in 68 of 68 archived versions (2026-05 to 2026-11); listed on the live page on 2026-11-30",
+    "n_captures": 69
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e",
+   "token_symbol": "USTB",
+   "role_address": "0x569d7dccbf6923350521ecbc28a555a500c4f0ec",
+   "claimed_role": "intermediary",
+   "label": "Midas: Instant Redemption Vault",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0x569d7dccbf6923350521ecbc28a555a500c4f0ec",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Midas: Instant Redemption Vault' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cMidas: Instant Redemption Vault\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+   "token_symbol": "USYC",
+   "role_address": "0xee35f963bfc71b51ec95147f26c030d674ea30e6",
+   "claimed_role": "issuer",
+   "label": "Teller (USDC)",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_current_page",
+   "notes": "Listed as Teller (USDC), Ethereum, on Circle's live page on 2026-11-30 and in every Internet Archive capture from 2026-01-13 on; not in the 2025 captures.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20250623223939",
+      "archive_url": "https://web.archive.org/web/20250623223939/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20250917060526",
+      "archive_url": "https://web.archive.org/web/20250917060526/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260113065714",
+      "archive_url": "https://web.archive.org/web/20260113065714/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260513165536",
+      "archive_url": "https://web.archive.org/web/20260513165536/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260909095417",
+      "archive_url": "https://web.archive.org/web/20260909095417/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260909095421",
+      "archive_url": "https://web.archive.org/web/20260909095421/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261108080617",
+      "archive_url": "https://web.archive.org/web/20261108080617/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261114055030",
+      "archive_url": "https://web.archive.org/web/20261114055030/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     }
+    ],
+    "summary": "in 6 of 8 archived versions (2026-01 to 2026-11); listed on the live page on 2026-11-30",
+    "n_captures": 10
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+   "token_symbol": "USYC",
+   "role_address": "0x5dbeccecebcdc2ce3258f6e638373d2923560c7d",
+   "claimed_role": "issuer",
+   "label": "Cross Chain Teller (USDC)",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_current_page",
+   "notes": "Listed as Cross Chain Teller (USDC), Ethereum, on Circle's live page on 2026-11-30 and in every Internet Archive capture from 2026-05-13 on; not in the 2026-01-13 capture, which lists 0x5575... instead.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20250623223939",
+      "archive_url": "https://web.archive.org/web/20250623223939/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20250917060526",
+      "archive_url": "https://web.archive.org/web/20250917060526/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260113065714",
+      "archive_url": "https://web.archive.org/web/20260113065714/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260513165536",
+      "archive_url": "https://web.archive.org/web/20260513165536/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260909095417",
+      "archive_url": "https://web.archive.org/web/20260909095417/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260909095421",
+      "archive_url": "https://web.archive.org/web/20260909095421/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261108080617",
+      "archive_url": "https://web.archive.org/web/20261108080617/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20261114055030",
+      "archive_url": "https://web.archive.org/web/20261114055030/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     }
+    ],
+    "summary": "in 5 of 8 archived versions (2026-05 to 2026-11); listed on the live page on 2026-11-30",
+    "n_captures": 10
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+   "token_symbol": "USYC",
+   "role_address": "0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a",
+   "claimed_role": "issuer",
+   "label": "Teller (USDC), September 2025",
+   "evidence_type": "official_issuer_archived",
+   "primary_url": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "archived_url": "https://web.archive.org/web/20250917060526/https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_archived_page",
+   "notes": "Listed as Teller (USDC), Ethereum, in the Internet Archive captures of 2025-06-23 and 2025-09-17 (the registry cites the second); absent from every capture from 2026-01-13 on and from the live page on 2026-11-30. Etherscan: no public name tag on 2026-11-30.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20250623223939",
+      "archive_url": "https://web.archive.org/web/20250623223939/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20250917060526",
+      "archive_url": "https://web.archive.org/web/20250917060526/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260113065714",
+      "archive_url": "https://web.archive.org/web/20260113065714/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260513165536",
+      "archive_url": "https://web.archive.org/web/20260513165536/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260909095417",
+      "archive_url": "https://web.archive.org/web/20260909095417/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260909095421",
+      "archive_url": "https://web.archive.org/web/20260909095421/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20261108080617",
+      "archive_url": "https://web.archive.org/web/20261108080617/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20261114055030",
+      "archive_url": "https://web.archive.org/web/20261114055030/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     }
+    ],
+    "summary": "in 2 of 8 archived versions (2025-06 to 2025-09); not on the live page on 2026-11-30",
+    "n_captures": 10
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+   "token_symbol": "USYC",
+   "role_address": "0x5575a88bec5b47ce8d270f6a4f2418865f16afd5",
+   "claimed_role": "issuer",
+   "label": "Cross Chain Teller (USDC), January 2026",
+   "evidence_type": "official_issuer_archived",
+   "primary_url": "https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "archived_url": "https://web.archive.org/web/20260113065714/https://developers.circle.com/tokenized/usyc/smart-contracts",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_archived_page",
+   "notes": "Listed as Cross Chain Teller (USDC), Ethereum, in the Internet Archive capture of 2026-01-13 only; absent from the 2025 captures, from every capture from 2026-05-13 on and from the live page on 2026-11-30. Etherscan: no public name tag on 2026-11-30.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20250623223939",
+      "archive_url": "https://web.archive.org/web/20250623223939/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20250917060526",
+      "archive_url": "https://web.archive.org/web/20250917060526/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260113065714",
+      "archive_url": "https://web.archive.org/web/20260113065714/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": true
+     },
+     {
+      "timestamp": "20260513165536",
+      "archive_url": "https://web.archive.org/web/20260513165536/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260909095417",
+      "archive_url": "https://web.archive.org/web/20260909095417/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20260909095421",
+      "archive_url": "https://web.archive.org/web/20260909095421/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20261108080617",
+      "archive_url": "https://web.archive.org/web/20261108080617/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     },
+     {
+      "timestamp": "20261114055030",
+      "archive_url": "https://web.archive.org/web/20261114055030/https://developers.circle.com/tokenized/usyc/smart-contracts",
+      "present": false
+     }
+    ],
+    "summary": "in 1 of 8 archived versions (2026-01); not on the live page on 2026-11-30",
+    "n_captures": 10
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+   "token_symbol": "USYC",
+   "role_address": "0xdd82875f0840aad58a455a70b88eed9f59cec7c7",
+   "claimed_role": "intermediary",
+   "label": "Usual: Treasury",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0xdd82875f0840aad58a455a70b88eed9f59cec7c7",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Usual: Treasury' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cUsual: Treasury\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0x917991d52aa2fc1b5612a6aa5e4e81d580f97532",
+   "token_symbol": "ZTLN",
+   "role_address": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+   "claimed_role": "intermediary",
+   "label": "Balancer: Vault",
+   "evidence_type": "explorer_label",
+   "primary_url": "https://etherscan.io/address/0xba12222222228d8ba445958a75a0704d566bf2c8",
+   "archived_url": "unknown",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_explorer_tag",
+   "notes": "Etherscan public name tag 'Balancer: Vault' confirmed on 2026-11-10 and again in the page title on 2026-11-30. Third-party label, not issuer-published.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [],
+    "summary": "Etherscan page title on 2026-11-30: \u201cBalancer: Vault\u201d"
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "token_symbol": "mTBILL",
+   "role_address": "0x99361435420711723af805f08187c9e6bf796683",
+   "claimed_role": "issuer",
+   "label": "mTBILL Issuance vault",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://docs.midas.app/resources/smart-contracts-registry",
+   "archived_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_archived_page_live_blocked",
+   "notes": "Listed as mTBILL Issuance vault in both Internet Archive captures of Midas's registry (2026-10-08 and 2026-11-10). The live page answered our script with HTTP 403 on 2026-11-30; a co-author reports that it loads in a browser and lists all five mTBILL addresses.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20261008055319",
+      "archive_url": "https://web.archive.org/web/20261008055319/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     },
+     {
+      "timestamp": "20261110143749",
+      "archive_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     }
+    ],
+    "summary": "in 2 of 2 archived versions (2026-10 to 2026-11); live page refused the automated check (HTTP 403) on 2026-11-30",
+    "n_captures": 3
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "token_symbol": "mTBILL",
+   "role_address": "0x569d7dccbf6923350521ecbc28a555a500c4f0ec",
+   "claimed_role": "issuer",
+   "label": "mTBILL Instant Redemption vault",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://docs.midas.app/resources/smart-contracts-registry",
+   "archived_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_archived_page_live_blocked",
+   "notes": "Listed as mTBILL Instant Redemption vault in both Internet Archive captures of Midas's registry (2026-10-08 and 2026-11-10). The live page answered our script with HTTP 403 on 2026-11-30; a co-author reports that it loads in a browser and lists all five mTBILL addresses.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20261008055319",
+      "archive_url": "https://web.archive.org/web/20261008055319/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     },
+     {
+      "timestamp": "20261110143749",
+      "archive_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     }
+    ],
+    "summary": "in 2 of 2 archived versions (2026-10 to 2026-11); live page refused the automated check (HTTP 403) on 2026-11-30",
+    "n_captures": 3
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "token_symbol": "mTBILL",
+   "role_address": "0x9b2c5e30e3b1f6369fc746a1c1e47277396af15d",
+   "claimed_role": "issuer",
+   "label": "mEDGE Redemption Vault",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://docs.midas.app/resources/smart-contracts-registry",
+   "archived_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_archived_page_live_blocked",
+   "notes": "Listed as mEDGE Redemption Vault in both Internet Archive captures of Midas's registry (2026-10-08 and 2026-11-10). The live page answered our script with HTTP 403 on 2026-11-30; a co-author reports that it loads in a browser and lists all five mTBILL addresses.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20261008055319",
+      "archive_url": "https://web.archive.org/web/20261008055319/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     },
+     {
+      "timestamp": "20261110143749",
+      "archive_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     }
+    ],
+    "summary": "in 2 of 2 archived versions (2026-10 to 2026-11); live page refused the automated check (HTTP 403) on 2026-11-30",
+    "n_captures": 3
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "token_symbol": "mTBILL",
+   "role_address": "0xac14a14f578c143625fc8f54218911e8f634184d",
+   "claimed_role": "issuer",
+   "label": "mMEV Redemption Vault",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://docs.midas.app/resources/smart-contracts-registry",
+   "archived_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_archived_page_live_blocked",
+   "notes": "Listed as mMEV Redemption Vault in both Internet Archive captures of Midas's registry (2026-10-08 and 2026-11-10). The live page answered our script with HTTP 403 on 2026-11-30; a co-author reports that it loads in a browser and lists all five mTBILL addresses.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20261008055319",
+      "archive_url": "https://web.archive.org/web/20261008055319/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     },
+     {
+      "timestamp": "20261110143749",
+      "archive_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     }
+    ],
+    "summary": "in 2 of 2 archived versions (2026-10 to 2026-11); live page refused the automated check (HTTP 403) on 2026-11-30",
+    "n_captures": 3
+   }
+  },
+  {
+   "chain": "ethereum",
+   "token_contract": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "token_symbol": "mTBILL",
+   "role_address": "0x0d89c1c4799353f3805a3e6c4e1cbbb83217d123",
+   "claimed_role": "issuer",
+   "label": "mBASIS Instant Redemption vault",
+   "evidence_type": "official_issuer",
+   "primary_url": "https://docs.midas.app/resources/smart-contracts-registry",
+   "archived_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+   "accessed_at": "2026-11-30",
+   "valid_from": "unknown",
+   "valid_to": "unknown",
+   "verification_status": "verified_archived_page_live_blocked",
+   "notes": "Listed as mBASIS Instant Redemption vault in both Internet Archive captures of Midas's registry (2026-10-08 and 2026-11-10). The live page answered our script with HTTP 403 on 2026-11-30; a co-author reports that it loads in a browser and lists all five mTBILL addresses.",
+   "last_checked": "2026-11-30",
+   "web_history": {
+    "versions": [
+     {
+      "timestamp": "20261008055319",
+      "archive_url": "https://web.archive.org/web/20261008055319/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     },
+     {
+      "timestamp": "20261110143749",
+      "archive_url": "https://web.archive.org/web/20261110143749/https://docs.midas.app/resources/smart-contracts-registry",
+      "present": true
+     }
+    ],
+    "summary": "in 2 of 2 archived versions (2026-10 to 2026-11); live page refused the automated check (HTTP 403) on 2026-11-30",
+    "n_captures": 3
+   }
+  }
+ ]
+}

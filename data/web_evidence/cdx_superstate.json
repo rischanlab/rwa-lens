@@ -1,0 +1,490 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=docs.superstate.com%2Finvestors%2Fsmart-contracts&output=json&from=2024&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Clength",
+ "status": 200,
+ "fetched_at": "2026-11-30T00:27:34Z",
+ "rows": [
+  {
+   "timestamp": "20260512101301",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "YO4FDGOAKS7XGR7JAR2OVO64JQDWXGBC",
+   "length": "63249"
+  },
+  {
+   "timestamp": "20260610070403",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "BCWIYRHALHBEB3FBWWEOU3CTHHX5QYDT",
+   "length": "85281"
+  },
+  {
+   "timestamp": "20260626155127",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "E5BD63VFBR2M3ANZVFAYT7KPP7RMAOK5",
+   "length": "85226"
+  },
+  {
+   "timestamp": "20260713005503",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "KAY4TGETUEFM3H423IYOJGQT4TF2SWBP",
+   "length": "86811"
+  },
+  {
+   "timestamp": "20260725154455",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "IAXW7HYBYU6L446KVEMLKVXKZZ6AAKWC",
+   "length": "88118"
+  },
+  {
+   "timestamp": "20260727093256",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "QTKFHEKVT6EU2JACXR5BKLWJCURA3CC2",
+   "length": "87654"
+  },
+  {
+   "timestamp": "20260803094909",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "ICFQ6GNFLRYM6OTMOYXO6R2HFDEWFJF3",
+   "length": "87344"
+  },
+  {
+   "timestamp": "20260803094922",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "52KQ4NJWR26WPGFQA7GXBXZTC6LBFO5M",
+   "length": "88477"
+  },
+  {
+   "timestamp": "20260803094924",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "QYBVEPOH7M6U2EZMBUH4WJIM2BWRO3O3",
+   "length": "88312"
+  },
+  {
+   "timestamp": "20260826053531",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "X3WF6UQLLJZMR2U4STZ37Z3MHQHHVPM5",
+   "length": "97358"
+  },
+  {
+   "timestamp": "20260918104856",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "ILZOAZEDUSWUJEKOO4ONJXYZHPGBTZNQ",
+   "length": "99331"
+  },
+  {
+   "timestamp": "20260918105706",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "ILZOAZEDUSWUJEKOO4ONJXYZHPGBTZNQ",
+   "length": "99329"
+  },
+  {
+   "timestamp": "20260918132013",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "FFK7SHXH2XIAAYZPU6PVLHEHEK3JHVY7",
+   "length": "99497"
+  },
+  {
+   "timestamp": "20260918140654",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "QWDKS7BIGB7MOUOO3RXWKZU743MJ7YDB",
+   "length": "98294"
+  },
+  {
+   "timestamp": "20260920050022",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "GVOAGGKXEGOLUBGKRI4WUQ6J2BLQ57LT",
+   "length": "98417"
+  },
+  {
+   "timestamp": "20260921055718",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "3AOJ5YF3MPU5KKF63NYLFR5HHE62FVLH",
+   "length": "98354"
+  },
+  {
+   "timestamp": "20260922011448",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "FIZIO36IYNBHT3VGO4RTRRUV24EHSZQM",
+   "length": "98520"
+  },
+  {
+   "timestamp": "20260923015952",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "MAGGMZ5OBDAPNGCNWLV7HZLF62MN7TI5",
+   "length": "99171"
+  },
+  {
+   "timestamp": "20260926034641",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "HASC56JQ2VWMWDSTN2RDDJVKNXWAQE4G",
+   "length": "98674"
+  },
+  {
+   "timestamp": "20260927033721",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "ATSU3X743NRAT6UL7TQURYLUYPN6IEYZ",
+   "length": "98427"
+  },
+  {
+   "timestamp": "20260928033719",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "KN6LAS5OZQB33723HAARUTWU567L3DPH",
+   "length": "98951"
+  },
+  {
+   "timestamp": "20260929034959",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "4E7S7XPRSBUU5ZB7XQCFMWBQDRV67Z5X",
+   "length": "98349"
+  },
+  {
+   "timestamp": "20261003040419",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "FYTAOHLJSANSKGDX4HLKV5TLBH3DCFR2",
+   "length": "99091"
+  },
+  {
+   "timestamp": "20261004034527",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "7VDLEXVXJZ3GHLBJXDIJJVUNJBPA7H6M",
+   "length": "98725"
+  },
+  {
+   "timestamp": "20261005041027",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "B4O7AYQB4UCK4N5MHZKWO7PP7GBLATWA",
+   "length": "99105"
+  },
+  {
+   "timestamp": "20261006040155",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "GERO4H57SNYLPFRXJEOPPEKEF36VPXSY",
+   "length": "98700"
+  },
+  {
+   "timestamp": "20261008041330",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "7XYPLYVE64EZNO2GWQ57E6EPIHBS76KA",
+   "length": "99127"
+  },
+  {
+   "timestamp": "20261009042444",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "ATMSVZOW3WCIZOT3IAJKUBGKTD474WH4",
+   "length": "98818"
+  },
+  {
+   "timestamp": "20261011041118",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "DCGPXQBMIZQLFVBPWNZHWW5US6SX5I5T",
+   "length": "99295"
+  },
+  {
+   "timestamp": "20261012035031",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "S67UDXF5OFGDMN2ZF3AK654VGCOWDVTP",
+   "length": "99154"
+  },
+  {
+   "timestamp": "20261013040401",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "H4H4UCAGF5COD2IVSGNTG6J72YKCNEWS",
+   "length": "99151"
+  },
+  {
+   "timestamp": "20261015043521",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "PAQAXRHD6ZUCA3N36OSPP53RVXWEBWNR",
+   "length": "98821"
+  },
+  {
+   "timestamp": "20261016041904",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "I7WCG6SI4U77DWFRO62SQUVAYW2EYB7Z",
+   "length": "99803"
+  },
+  {
+   "timestamp": "20261017042709",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "AYA3F3LYMN6QJZOKHBGM4XFNRO7YRD4V",
+   "length": "99559"
+  },
+  {
+   "timestamp": "20261018045857",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "B7KCIDTRZFSZGI5FBFR3QQ4MRHBDW65J",
+   "length": "99565"
+  },
+  {
+   "timestamp": "20261019060757",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "JCOLDJSIBJWXZIXNS7SY3JLA76XD6ITV",
+   "length": "99326"
+  },
+  {
+   "timestamp": "20261019082721",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "YK2D2BZRQ5GKKTKJOJBCCUN54HWP2FBF",
+   "length": "99712"
+  },
+  {
+   "timestamp": "20261019131104",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "FOSA66CIXIM4SDRM3FAYC7TNRNH7XQE4",
+   "length": "100049"
+  },
+  {
+   "timestamp": "20261019132326",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "5XU44P7VFXHTVZAQ2ILDSOJZZDOCWHTR",
+   "length": "100097"
+  },
+  {
+   "timestamp": "20261020044806",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "SYWRN7EL5HZ2UFJCTQFTHUK74TH6ND5D",
+   "length": "100454"
+  },
+  {
+   "timestamp": "20261021040635",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "X25RDVFXXVQE4UT4VXQS2HV4DCOUIRUO",
+   "length": "100513"
+  },
+  {
+   "timestamp": "20261022040308",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "LYFXNBJFDTNO332VMA77MOQ3VWM23X56",
+   "length": "100288"
+  },
+  {
+   "timestamp": "20261023043453",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "7DCICPR3KPWYZXLB5S7PEGVDALXGOR5Z",
+   "length": "100776"
+  },
+  {
+   "timestamp": "20261024043843",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "ZUON4PWSLFTG6IHHXA7SNGQZERNIXB2O",
+   "length": "100414"
+  },
+  {
+   "timestamp": "20261025042440",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "26HON22DQ2HVKCDXCZMNY5FM4F744ZWW",
+   "length": "100446"
+  },
+  {
+   "timestamp": "20261026041626",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "466LVBTJMYZIVYRHFW6JUOTCQSD6HI2J",
+   "length": "100713"
+  },
+  {
+   "timestamp": "20261027043931",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "BDXFWA2S5RBI7DI3ZFKXPRPFLXYSCW5C",
+   "length": "100550"
+  },
+  {
+   "timestamp": "20261028043825",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "54Q6RSTNPVR4FH4NK7LJ4PSNARYCXFFK",
+   "length": "100823"
+  },
+  {
+   "timestamp": "20261029044312",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "SWB2ZMBFO77CQHDO6JJRD5VJYDCND52G",
+   "length": "100694"
+  },
+  {
+   "timestamp": "20261101043942",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "EXJ7NZA7WGDDKMLVET344KZPQCA2C7TF",
+   "length": "98162"
+  },
+  {
+   "timestamp": "20261102041536",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "PUH6PHKZCNVUOCARIIEHDIG5UUSQ7JNU",
+   "length": "97961"
+  },
+  {
+   "timestamp": "20261105040303",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "OE6PZZUNIOKOKS4A6K44VT6VF2OZ2HQI",
+   "length": "97962"
+  },
+  {
+   "timestamp": "20261106041858",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "KTDJWZEQ2EB74LI6G2AE4X5SMDZQ4P3T",
+   "length": "98084"
+  },
+  {
+   "timestamp": "20261107041251",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "TTLWV7R5SGD36VRS3YFSZQCAQA34BZBA",
+   "length": "98082"
+  },
+  {
+   "timestamp": "20261108035829",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "7WWYEGVKLV66QJXEXC5EU6TTV2BVLE3Y",
+   "length": "98412"
+  },
+  {
+   "timestamp": "20261109040445",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "KOPMVME6UGMPXBVU76WCM2Y7SMQAFZTZ",
+   "length": "98407"
+  },
+  {
+   "timestamp": "20261110043355",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "4PD5NYDFLZLFZVP3U3ZZNT6MX5YYEVJG",
+   "length": "97964"
+  },
+  {
+   "timestamp": "20261110134115",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "LKBUIKAIY4PJLNWMEKU6DGCFZRPS5R2W",
+   "length": "98121"
+  },
+  {
+   "timestamp": "20261111044303",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "JNIU3CESBYMLLKLKWE4M2HNX6IGWUVKA",
+   "length": "97999"
+  },
+  {
+   "timestamp": "20261112041838",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "L54QWIG6TI7527XQWVMHYTN62B4VV4QD",
+   "length": "98086"
+  },
+  {
+   "timestamp": "20261113042815",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "THLDTXGUGQA7F5DD6EAQ5FUZL644AQGP",
+   "length": "98126"
+  },
+  {
+   "timestamp": "20261113194427",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "JAI72FKPB4RWFMR3UHTLMWEELFT4MNOM",
+   "length": "99605"
+  },
+  {
+   "timestamp": "20261117045455",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "ATY7YDCHAAJXAUKS42UV2L3XEGRIV247",
+   "length": "99515"
+  },
+  {
+   "timestamp": "20261119060452",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "CQO4BVOYD4ZR6NNNWSNYZXG4OVRNO7V6",
+   "length": "100383"
+  },
+  {
+   "timestamp": "20261120041708",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "2LQZ2WYFQBTVHHIHCKBCNGPF57G4ORLO",
+   "length": "100294"
+  },
+  {
+   "timestamp": "20261120043710",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "YAJH2VTZP7AGI7OP3HP24BYAE5TM4HR7",
+   "length": "100738"
+  },
+  {
+   "timestamp": "20261120050011",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "MEEJF74KLL7R4E3PYUHTYZ4ZFESQBHJM",
+   "length": "99885"
+  },
+  {
+   "timestamp": "20261122035540",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "UJX7M3UVDK6A4O4U6MCXHFIJPGB2U6OU",
+   "length": "100043"
+  },
+  {
+   "timestamp": "20261124052644",
+   "original": "https://docs.superstate.com/investors/smart-contracts",
+   "statuscode": "200",
+   "digest": "NZDWWNVH6IPURKDYFSZ2KUGD5IYEOCLA",
+   "length": "100025"
+  }
+ ]
+}

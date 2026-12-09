@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rwa-lens</title>
+  <meta name="description" content="Evidence-aware visualization of rule-based transfer categories for tokenized real-world assets: which Transfer events each rule claims, and what each address role rests on.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a78d6'/%3E%3Cpath d='M6 22 C12 22 12 10 18 10 S24 22 26 22' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand">
+        <h1>rwa-lens</h1>
+        <span>rule-based transfer categories, with their evidence</span>
+      </div>
+      <div class="controls">
+        <label>Asset <select id="asset" aria-label="Asset"></select></label>
+        <label>Month <select id="month" aria-label="Month"></select></label>
+        <button id="theme" class="ghost" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h2>How much of a tokenized asset's recorded transfer volume does each classification rule claim, and on what evidence?</h2>
+      <p>Mints and burns of a tokenized fund appear on chain as ERC-20 Transfer events from and to the zero address, alongside transfers to issuer contracts and pools. Counted together, they can make recorded turnover many times larger than the turnover left after these rules. The views below show the volume each rule claims, what is left after each one, how much of the supply the retained addresses hold, and the evidence each address role rests on.</p>
+      <p>A Transfer event is not a trade, subscription or redemption by itself: the categories are rule outputs, and residual turnover is gross Transfer-event volume that no earlier rule claims, divided by closing supply: neither a measure nor a bound of executed secondary-market trading. Every category comes from <a href="https://github.com/Atytmr07/rwa-liquidity">rwa-liquidity</a>'s own classification.</p>
+    </section>
+
+    <section class="block" id="overview">
+      <h3>Across assets</h3>
+      <p class="lede">Volume of all Transfer events (hollow) and of residual events only (filled), as a share of closing supply, for the month selected above. The gap is the classification factor <i>F</i>. Select a row to open that asset.</p>
+      <div class="card">
+        <div class="card-head">
+          <h4 id="overview-title">Recorded versus residual turnover</h4>
+          <button class="ghost table-toggle" type="button" data-for="overview" aria-pressed="false">Table</button>
+        </div>
+        <div class="scroll-x"><div id="overview-chart"></div></div>
+        <div id="overview-table" hidden></div>
+        <p class="foot" id="overview-foot"></p>
+      </div>
+    </section>
+
+    <section class="block" id="asset-section">
+      <div class="asset-head">
+        <h3 id="asset-symbol"></h3>
+        <span class="name" id="asset-name"></span>
+        <span id="asset-tags"></span>
+      </div>
+      <div id="asset-notices"></div>
+      <div class="kpis" id="kpis"></div>
+
+      <div class="grid main">
+        <div class="card">
+          <div class="card-head">
+            <h4>Role lanes</h4>
+            <button class="ghost table-toggle" type="button" data-for="lanes" aria-pressed="false">Table</button>
+          </div>
+          <p class="lede" id="lanes-lede">Each address sits in the lane of its role; lanes are roles, not a path that tokens travel. The zero address appears twice, as the source of creation and the sink of destruction, so it never becomes a hub. Edge colour is the rule that classified the Transfer event; width is max(1.6 px, k × volume), so edges at the 1.6 px floor are not to scale. Node height is the closing balance. This is a role-ordered event graph: not a conserved Sankey and not a trace of token units. For assets with monthly aggregates only, a category summary replaces the graph, because the endpoints are not observed. A glyph beside an issuer or pool gives the kind of evidence for its role. Select an address to see that evidence.</p>
+          <div class="legend" id="legend" role="group" aria-label="Show or hide categories"></div>
+          <div class="scroll-x"><div id="lanes-chart"></div></div>
+          <div id="lanes-table" hidden></div>
+          <p class="foot" id="lanes-foot"></p>
+        </div>
+        <aside class="card evidence" id="evidence" aria-live="polite"></aside>
+      </div>
+
+      <div class="grid two" style="margin-top:16px">
+        <div class="card">
+          <div class="card-head">
+            <h4>Category-ablation ladder</h4>
+            <button class="ghost table-toggle" type="button" data-for="ladder" aria-pressed="false">Table</button>
+          </div>
+          <p class="lede">Turnover that remains as each category is removed, in a fixed display order (this is not the classifier's precedence). Select a step to fade the removed categories in the lanes above.</p>
+          <div id="ladder-chart"></div>
+          <div id="ladder-table" hidden></div>
+          <p class="foot" id="ladder-foot"></p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <h4>Address-balance coverage</h4>
+            <button class="ghost table-toggle" type="button" data-for="coverage" aria-pressed="false">Table</button>
+          </div>
+          <p class="lede">Closing supply split into listed pooling contracts, whose beneficiaries are not resolved in this data, the ten largest retained addresses, and the rest. These are address balances, not beneficial owners. Retained-address concentration shrinks with coverage <i>C</i>: HHI<sub>ret</sub> = C² × HHI<sub>cond</sub>.</p>
+          <div id="coverage-chart"></div>
+          <div id="coverage-table" hidden></div>
+          <p class="foot" id="coverage-foot"></p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px" id="months-card">
+        <div class="card-head">
+          <h4>Month by month</h4>
+          <button class="ghost table-toggle" type="button" data-for="months" aria-pressed="false">Table</button>
+        </div>
+        <p class="lede">Share of recorded volume in each category, recorded and residual turnover, and address-balance coverage C, for every month in the panel.</p>
+        <div class="scroll-x"><div id="months-chart"></div></div>
+        <div id="months-table" hidden></div>
+      </div>
+      <div class="card" style="margin-top:16px" id="check-card">
+        <div class="card-head">
+          <h4>Check it yourself</h4>
+        </div>
+        <div id="check-body"></div>
+      </div>
+    </section>
+
+    <section class="block" id="registry">
+      <h3>Evidence registry</h3>
+      <p class="lede">Every address that a rule treats differently from an ordinary holder: the kind of evidence behind its role, the page that documents it, and whether the Internet Archive's copies of that page list it. A filled mark is an archived version of the issuer's page that contains the address; a hollow mark is a version that does not.</p>
+      <div class="card"><div id="registry-body"></div></div>
+    </section>
+
+    <footer>
+      <p id="provenance"></p>
+      <p>Event-level views marked <span class="tag synthetic">synthetic</span> use constructed data in rwa-liquidity's schema; they demonstrate the views, not any real fund. Run <code>rwa-lens fetch</code> to build the same views from a real asset-month.</p>
+      <p><a href="https://github.com/Atytmr07/rwa-liquidity">rwa-liquidity</a> computes every number. rwa-lens draws them. MIT licence.</p>
+    </footer>
+  </main>
+
+  <div class="tip" id="tip" role="tooltip"></div>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>

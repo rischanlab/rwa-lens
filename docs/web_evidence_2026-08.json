@@ -1,0 +1,310 @@
+{
+ "attestation": {
+  "OUSG:0x93358db73b6cd4b98d89c8f5f230e81a95c2643a": {
+   "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "first_listed": "20250613",
+   "last_listed": "20261114",
+   "live": true,
+   "evidence_type": "official_issuer",
+   "label": "OUSG_InstantManager"
+  },
+  "OUSG:0x2826989983e3a66f0622132d019c2ae173eb6a43": {
+   "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "first_listed": "20240615",
+   "last_listed": "20261114",
+   "live": true,
+   "evidence_type": "official_issuer_deprecated",
+   "label": "OUSGInstantManager (legacy)"
+  },
+  "OUSG:0x72be8c14b7564f7a61ba2f6b7e50d18dc1d4b63d": {
+   "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "first_listed": "20250613",
+   "last_listed": "20261114",
+   "live": true,
+   "evidence_type": "official_issuer",
+   "label": "OUSG Recipient, for manual redemptions"
+  },
+  "OUSG:0xf16c188c2d411627d39655a60409ec6707d3d5e8": {
+   "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "first_listed": "20240224",
+   "last_listed": "20261114",
+   "live": true,
+   "evidence_type": "official_issuer_deprecated",
+   "label": "OUSGManager (legacy)"
+  },
+  "OUSG:0x3501883a646f1f8417bcb62162372550954d618f": {
+   "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "first_listed": "20240224",
+   "last_listed": "20261114",
+   "live": true,
+   "evidence_type": "official_issuer_deprecated",
+   "label": "CashManager (legacy)"
+  },
+  "USTB:0x4c21b7577c8fe8b0b0669165ee7c8f67fa1454cf": {
+   "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "first_listed": "20260512",
+   "last_listed": "20261124",
+   "live": true,
+   "evidence_type": "official_issuer",
+   "label": "USTB RedemptionIdle Proxy"
+  },
+  "USYC:0xee35f963bfc71b51ec95147f26c030d674ea30e6": {
+   "months": [
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "first_listed": "20260113",
+   "last_listed": "20261114",
+   "live": true,
+   "evidence_type": "official_issuer",
+   "label": "Teller (USDC)"
+  },
+  "USYC:0x5dbeccecebcdc2ce3258f6e638373d2923560c7d": {
+   "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08"
+   ],
+   "first_listed": "20260513",
+   "last_listed": "20261114",
+   "live": true,
+   "evidence_type": "official_issuer",
+   "label": "Cross Chain Teller (USDC)"
+  },
+  "USYC:0x5c73e1cfdd85b7f1d608f7f7736fc8c653513b7a": {
+   "months": [],
+   "first_listed": "20250623",
+   "last_listed": "20250917",
+   "live": false,
+   "evidence_type": "official_issuer_archived",
+   "label": "Teller (USDC), September 2025"
+  },
+  "USYC:0x5575a88bec5b47ce8d270f6a4f2418865f16afd5": {
+   "months": [],
+   "first_listed": "20260113",
+   "last_listed": "20260113",
+   "live": false,
+   "evidence_type": "official_issuer_archived",
+   "label": "Cross Chain Teller (USDC), January 2026"
+  },
+  "mTBILL:0x99361435420711723af805f08187c9e6bf796683": {
+   "months": [],
+   "first_listed": "20261008",
+   "last_listed": "20261110",
+   "live": null,
+   "evidence_type": "official_issuer",
+   "label": "mTBILL Issuance vault"
+  },
+  "mTBILL:0x569d7dccbf6923350521ecbc28a555a500c4f0ec": {
+   "months": [],
+   "first_listed": "20261008",
+   "last_listed": "20261110",
+   "live": null,
+   "evidence_type": "official_issuer",
+   "label": "mTBILL Instant Redemption vault"
+  },
+  "mTBILL:0x9b2c5e30e3b1f6369fc746a1c1e47277396af15d": {
+   "months": [],
+   "first_listed": "20261008",
+   "last_listed": "20261110",
+   "live": null,
+   "evidence_type": "official_issuer",
+   "label": "mEDGE Redemption Vault"
+  },
+  "mTBILL:0xac14a14f578c143625fc8f54218911e8f634184d": {
+   "months": [],
+   "first_listed": "20261008",
+   "last_listed": "20261110",
+   "live": null,
+   "evidence_type": "official_issuer",
+   "label": "mMEV Redemption Vault"
+  },
+  "mTBILL:0x0d89c1c4799353f3805a3e6c4e1cbbb83217d123": {
+   "months": [],
+   "first_listed": "20261008",
+   "last_listed": "20261110",
+   "live": null,
+   "evidence_type": "official_issuer",
+   "label": "mBASIS Instant Redemption vault"
+  }
+ },
+ "policies": {
+  "BUIDL": {
+   "t_res": {
+    "registry": 0.10438496580433554,
+    "issuer_page_live_or_archived": 0.10438496580433554,
+    "attested_in_month": 0.10438496580433554,
+    "none": 0.10438496580433554
+   },
+   "issuer_linked_share": 0.0,
+   "issuer_linked_by_type": {}
+  },
+  "CANA": {
+   "t_res": {
+    "registry": 0.09290601397500714,
+    "issuer_page_live_or_archived": 0.09290601397500714,
+    "attested_in_month": 0.09290601397500714,
+    "none": 0.09290601397500714
+   },
+   "issuer_linked_share": 0.0,
+   "issuer_linked_by_type": {}
+  },
+  "CGT": {
+   "t_res": {
+    "registry": 1.746534047837766e-11,
+    "issuer_page_live_or_archived": 1.746534047837766e-11,
+    "attested_in_month": 1.746534047837766e-11,
+    "none": 1.746534047837766e-11
+   },
+   "issuer_linked_share": 0.0,
+   "issuer_linked_by_type": {}
+  },
+  "FDIT": {
+   "t_res": {
+    "registry": 0.693860161807351,
+    "issuer_page_live_or_archived": 0.693860161807351,
+    "attested_in_month": 0.693860161807351,
+    "none": 0.693860161807351
+   },
+   "issuer_linked_share": 0.0,
+   "issuer_linked_by_type": {}
+  },
+  "OUSG": {
+   "t_res": {
+    "registry": 0.056286410032173106,
+    "issuer_page_live_or_archived": 0.056286410032173106,
+    "attested_in_month": 0.056286410032173106,
+    "none": 0.27558450711027055
+   },
+   "issuer_linked_share": 0.4148785503366689,
+   "issuer_linked_by_type": {
+    "official_issuer": 0.4148785503366689
+   }
+  },
+  "STBT": {
+   "t_res": {
+    "registry": 0.0048210552523953,
+    "issuer_page_live_or_archived": 0.0048210552523953,
+    "attested_in_month": 0.0048210552523953,
+    "none": 0.0048210552523953
+   },
+   "issuer_linked_share": 0.0,
+   "issuer_linked_by_type": {}
+  },
+  "TBILL": {
+   "t_res": {
+    "registry": 0.4384534822998357,
+    "issuer_page_live_or_archived": 0.8964956643222073,
+    "attested_in_month": 0.8964956643222073,
+    "none": 0.8964956643222073
+   },
+   "issuer_linked_share": 0.2227686042181716,
+   "issuer_linked_by_type": {
+    "not_known": 0.2227686042181716
+   }
+  },
+  "USDM": {
+   "t_res": {
+    "registry": 0.035373018835619524,
+    "issuer_page_live_or_archived": 0.035373018835619524,
+    "attested_in_month": 0.035373018835619524,
+    "none": 0.035373018835619524
+   },
+   "issuer_linked_share": 0.0,
+   "issuer_linked_by_type": {}
+  },
+  "USTB": {
+   "t_res": {
+    "registry": 0.2529430090152189,
+    "issuer_page_live_or_archived": 0.2529430090152189,
+    "attested_in_month": 0.2529430090152189,
+    "none": 0.39275513079741997
+   },
+   "issuer_linked_share": 0.10599067705999145,
+   "issuer_linked_by_type": {
+    "official_issuer": 0.10599067705999145
+   }
+  },
+  "USYC": {
+   "t_res": {
+    "registry": 0.49274934091505235,
+    "issuer_page_live_or_archived": 0.49274934091505235,
+    "attested_in_month": 0.49274934091505235,
+    "none": 0.49274934091505235
+   },
+   "issuer_linked_share": 0.0,
+   "issuer_linked_by_type": {}
+  },
+  "mTBILL": {
+   "t_res": {
+    "registry": 0.10741411847387683,
+    "issuer_page_live_or_archived": 0.10741411847387683,
+    "attested_in_month": 0.10765483525882504,
+    "none": 0.10765483525882504
+   },
+   "issuer_linked_share": 0.0004855468960111043,
+   "issuer_linked_by_type": {
+    "official_issuer": 0.0004855468960111043
+   }
+  }
+ }
+}

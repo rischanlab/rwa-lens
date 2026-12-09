@@ -1,0 +1,3 @@
+asset_uid,source,symbol,name,total_supply,market_value_usd,price_usd,holder_count,retrieved_at,as_of,decimals
+ethereum:0x1b19c19393e2d034d8ff31ff34c81252fcbbee92,rwa-liquidity 0.1.1 replay (Ethereum mainnet),OUSG,Ondo Short-Term US Government Bond Fund,1205046.674479537555702557,,,50,2026-11-10T09:56:42+00:00,2026-09-01T00:00:00+00:00,18
+ethereum:0x136471a34f6ef19fe571effc1ca711fdb8e49f2b,rwa-liquidity 0.1.1 replay (Ethereum mainnet),USYC,US Yield Coin (Circle),38809332.514843,,,25,2026-11-10T09:56:42+00:00,2026-09-01T00:00:00+00:00,6

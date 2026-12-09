@@ -1,0 +1,140 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=docs.ondo.finance%2Faddresses&output=json&from=2024&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Clength",
+ "status": 200,
+ "fetched_at": "2026-11-30T00:26:31Z",
+ "rows": [
+  {
+   "timestamp": "20240224192743",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "OCQO52M7W4DVQOUVOIIQZKMPNUXDPMLO",
+   "length": "7180"
+  },
+  {
+   "timestamp": "20240303204231",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "T3PEBRVUCYTXO4CXARQZYCPUIQBPEIXO",
+   "length": "7731"
+  },
+  {
+   "timestamp": "20240615171921",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "E455SQV6PD62Y42AUSUTAI3YNA36EIO2",
+   "length": "11530"
+  },
+  {
+   "timestamp": "20240909083242",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "5WX5CY4XSJVT6VMRQXN325I3P7ZUKEQV",
+   "length": "12300"
+  },
+  {
+   "timestamp": "20241211063111",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "ZC67B2GRHOCTTTCF4NFSWIFNITQXIY5B",
+   "length": "12290"
+  },
+  {
+   "timestamp": "20250223123134",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "WFJXD5YUAUNVD6XECVJUKENQHBILEK3C",
+   "length": "13087"
+  },
+  {
+   "timestamp": "20250326144852",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "GEYQMLAWFQCNMSBRUVNFHRPGCPJG4F4M",
+   "length": "12419"
+  },
+  {
+   "timestamp": "20250613102130",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "OT7UMM5IBXRSVC3CQS5XRVUX2CZIEQMD",
+   "length": "13317"
+  },
+  {
+   "timestamp": "20250907082210",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "WVINCGZPQOJ4ONUQLJUA2QYKOEU6W5CZ",
+   "length": "13702"
+  },
+  {
+   "timestamp": "20251002033229",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "XN3KEB24O3OZI3SMYI3HCLRHAC2RFGFN",
+   "length": "15467"
+  },
+  {
+   "timestamp": "20260113122628",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "XFQ64ABB2YJONPKU2CC6Y6RM5HAUABUS",
+   "length": "15044"
+  },
+  {
+   "timestamp": "20260419083150",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "DMUABHG4KTM6LFZ5YWCQ77OQEL7QHR37",
+   "length": "60542"
+  },
+  {
+   "timestamp": "20260608082319",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "AYGW5E2A255IKTLO6Z7OXSL6SOEWWOXX",
+   "length": "63425"
+  },
+  {
+   "timestamp": "20260821155254",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "6MAWULWN3WA4NEQFJ5JLVQBTDDEXWVAQ",
+   "length": "53290"
+  },
+  {
+   "timestamp": "20261030110231",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "AYWTGKQ3TQU35QSCK3BPJBD322JWNQ47",
+   "length": "47844"
+  },
+  {
+   "timestamp": "20261031053554",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "BMDSAQA6SSUNOS6AWGGMMC3UASRDFU43",
+   "length": "48874"
+  },
+  {
+   "timestamp": "20261110130405",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "AH55WPO5MX6N6UCGSR22P2JRGBZ4SIIG",
+   "length": "49176"
+  },
+  {
+   "timestamp": "20261112055914",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "VBXD4XJHKQ7HEHAZYTCQJVFN65HX3MTI",
+   "length": "49647"
+  },
+  {
+   "timestamp": "20261114055155",
+   "original": "https://docs.ondo.finance/addresses",
+   "statuscode": "200",
+   "digest": "JLC3JYYEVAKEDFUG4QFEAMNXS7RD4AFT",
+   "length": "48800"
+  }
+ ]
+}
