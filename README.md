@@ -1,6 +1,6 @@
 # rwa-lens
 
-**Evidence-aware visualization of rule-based transfer categories for tokenized real-world assets (RWAs).**
+The RWA-lens is publicly accessible at [https://rischanlab.github.io/rwa-lens/](https://rischanlab.github.io/rwa-lens/)
 
 On chain, a tokenized fund's ERC-20 `Transfer` events mix token creation and destruction (from and to the zero address), transfers to and from issuer contracts, and transfers among other addresses. Summed together, they can make recorded turnover many times larger than what is left once those categories are removed. Ordinary transaction graphs add a second problem: the zero address takes part in every creation and destruction, so a force-directed layout draws it as the hub.
 
@@ -8,9 +8,6 @@ rwa-lens shows **how much recorded volume each classification rule claims, what 
 
 What it does not do: a `Transfer` event is not a trade, subscription or redemption by itself, residual turnover is an upper bound on transfers between unidentified addresses and not a measure of trading, and address-level concentration is not beneficial-owner concentration. The categories are rule outputs.
 
-**Live page:** `https://<your-user>.github.io/rwa-lens/` (after you enable GitHub Pages, see below)
-
-![The event-level views for the synthetic SYNTH-FUND dataset](docs/figures/page_demo.png)
 
 ## The views
 
